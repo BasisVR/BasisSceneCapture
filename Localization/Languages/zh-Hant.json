@@ -1,0 +1,218 @@
+{
+  "code": "zh-Hant",
+  "nativeName": "繁體中文",
+  "entries": [
+    {
+      "key": "settings.developer.capture.title",
+      "value": "場景擷取"
+    },
+    {
+      "key": "settings.developer.capture.includeRemotes",
+      "value": "錄製其他玩家"
+    },
+    {
+      "key": "settings.developer.capture.includeRemotes.tooltip",
+      "value": "依你所見錄製每位玩家的虛擬形象，而不只是你自己的。"
+    },
+    {
+      "key": "settings.developer.capture.includeScene",
+      "value": "錄製世界與道具"
+    },
+    {
+      "key": "settings.developer.capture.includeScene.tooltip",
+      "value": "錄製世界、已生成的道具、燈光，以及其中所有會動的物件。"
+    },
+    {
+      "key": "settings.developer.capture.exportGeometry",
+      "value": "匯出幾何體"
+    },
+    {
+      "key": "settings.developer.capture.exportGeometry.tooltip",
+      "value": "儲存網格、蒙皮、混合變形、材質與紋理，讓 Blender 能重建場景。關閉後只錄製動作。"
+    },
+    {
+      "key": "settings.developer.capture.microphone",
+      "value": "錄製我的麥克風"
+    },
+    {
+      "key": "settings.developer.capture.microphone.tooltip",
+      "value": "將你的麥克風聲音儲存為與擷取內容同步的 WAV 檔案。"
+    },
+    {
+      "key": "settings.developer.capture.peerMicrophone",
+      "value": "傳送我的麥克風聲音"
+    },
+    {
+      "key": "settings.developer.capture.peerMicrophone.tooltip",
+      "value": "當伺服器管理員收集擷取內容，或你允許他人錄製你時，將麥克風聲音連同虛擬形象動作一併傳送。"
+    },
+    {
+      "key": "settings.developer.capture.maxMinutes",
+      "value": "長度上限（分鐘）"
+    },
+    {
+      "key": "settings.developer.capture.maxMinutes.tooltip",
+      "value": "達到此分鐘數後自動停止錄製。0 代表沒有限制。"
+    },
+    {
+      "key": "settings.developer.capture.status.title",
+      "value": "狀態"
+    },
+    {
+      "key": "settings.developer.capture.status.idle",
+      "value": "未在錄製。"
+    },
+    {
+      "key": "settings.developer.capture.status.recording",
+      "value": "正在錄製。"
+    },
+    {
+      "key": "settings.developer.capture.status.peer",
+      "value": "正在為伺服器管理員錄製你的虛擬形象。"
+    },
+    {
+      "key": "settings.developer.capture.status.exporting",
+      "value": "正在儲存幾何體與紋理：{0}%"
+    },
+    {
+      "key": "settings.developer.capture.status.done",
+      "value": "已完成。請在 Blender 中透過「檔案 > 匯入 > Basis Capture」匯入錄製內容。"
+    },
+    {
+      "key": "settings.developer.capture.status.failed",
+      "value": "擷取失敗：{0}"
+    },
+    {
+      "key": "settings.developer.capture.status.stats",
+      "value": "{0}，{1} 幀，{2} 個角色，{3} MB 動作資料，{4} 個網格，{5} 張紋理"
+    },
+    {
+      "key": "settings.developer.capture.start",
+      "value": "開始擷取"
+    },
+    {
+      "key": "settings.developer.capture.start.tooltip",
+      "value": "開始或停止錄製供 Blender 使用的場景。"
+    },
+    {
+      "key": "settings.developer.capture.stop",
+      "value": "停止擷取"
+    },
+    {
+      "key": "settings.developer.capture.openFolder",
+      "value": "開啟擷取資料夾"
+    },
+    {
+      "key": "settings.developer.capture.rate",
+      "value": "擷取頻率"
+    },
+    {
+      "key": "settings.developer.capture.rate.tooltip",
+      "value": "每秒錄製姿勢的次數。頻率越高，在 Blender 中慢動作越流暢，檔案也越大。「每一幀」會依照你的幀率。"
+    },
+    {
+      "key": "settings.developer.capture.rate.hz",
+      "value": "{0} Hz"
+    },
+    {
+      "key": "settings.developer.capture.rate.every",
+      "value": "每一幀"
+    },
+    {
+      "key": "settings.developer.capture.lock",
+      "value": "鎖定此伺服器的擷取功能"
+    },
+    {
+      "key": "settings.developer.capture.unlock",
+      "value": "解除鎖定此伺服器的擷取功能"
+    },
+    {
+      "key": "settings.developer.capture.lock.tooltip",
+      "value": "僅限伺服器管理員。鎖定期間，除了擁有 basis.capture.record 權限的人以外，此伺服器上任何人都無法錄製場景或虛擬形象。"
+    },
+    {
+      "key": "settings.developer.capture.lock.locked",
+      "value": "此伺服器已鎖定擷取功能。請管理員解除鎖定。"
+    },
+    {
+      "key": "settings.developer.capture.lock.bypass",
+      "value": "此伺服器已鎖定擷取功能，但你的權限允許你錄製。"
+    },
+    {
+      "key": "settings.developer.capture.lock.open",
+      "value": "此伺服器允許場景擷取。"
+    },
+    {
+      "key": "settings.developer.capture.lock.unsupported",
+      "value": "此伺服器不支援場景擷取，因此錄製已關閉。"
+    },
+    {
+      "key": "settings.developer.capture.section.what",
+      "value": "錄製內容"
+    },
+    {
+      "key": "settings.developer.capture.section.quality",
+      "value": "品質"
+    },
+    {
+      "key": "settings.developer.capture.section.privacy",
+      "value": "他人錄製時"
+    },
+    {
+      "key": "settings.developer.capture.consent.title",
+      "value": "場景錄製請求"
+    },
+    {
+      "key": "settings.developer.capture.consent.body",
+      "value": "{0} 想要錄製此場景，以便在 Blender 中算繪，其中也包括你：你的虛擬形象及其動作、臉部與眼部活動。如果你允許，你的用戶端也會以完整品質錄製你的虛擬形象，並在對方停止錄製時傳送給對方；若已開啟「傳送我的麥克風聲音」，也會包含你的麥克風聲音。如果你拒絕，對方的錄製內容中就不會有你。"
+    },
+    {
+      "key": "settings.developer.capture.consent.allow",
+      "value": "允許"
+    },
+    {
+      "key": "settings.developer.capture.consent.decline",
+      "value": "拒絕"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy",
+      "value": "錄製請求"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.tooltip",
+      "value": "伺服器管理員請求錄製你時要如何處理。如果你拒絕，對方的錄製內容中就不會有你。"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.ask",
+      "value": "詢問我"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.allow",
+      "value": "一律允許"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.decline",
+      "value": "一律拒絕"
+    },
+    {
+      "key": "settings.developer.capture.consent.recording",
+      "value": "你已允許 {0} 錄製你。你的虛擬形象正在本機錄製，對方停止錄製時會傳送給對方。"
+    },
+    {
+      "key": "settings.developer.capture.consent.autoDeclined",
+      "value": "{0} 請求錄製你，該請求已自動拒絕。"
+    },
+    {
+      "key": "settings.developer.capture.consent.summary",
+      "value": "玩家：{0} 人允許，{1} 人拒絕，{2} 人尚未回應。只會錄製已允許的玩家。"
+    },
+    {
+      "key": "settings.developer.capture.consent.unavailable",
+      "value": "無法詢問其他玩家，因此只會錄製你和世界。"
+    },
+    {
+      "key": "settings.developer.capture.lock.adminsOnly",
+      "value": "此伺服器上只有管理員可以錄製。如果有管理員要錄製，會先徵求你的同意。"
+    }
+  ]
+}

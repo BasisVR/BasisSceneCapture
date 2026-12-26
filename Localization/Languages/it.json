@@ -1,0 +1,218 @@
+{
+  "code": "it",
+  "nativeName": "Italiano",
+  "entries": [
+    {
+      "key": "settings.developer.capture.title",
+      "value": "Cattura della scena"
+    },
+    {
+      "key": "settings.developer.capture.includeRemotes",
+      "value": "Registra gli altri giocatori"
+    },
+    {
+      "key": "settings.developer.capture.includeRemotes.tooltip",
+      "value": "Registra l'avatar di ogni giocatore come lo vedi tu, non solo il tuo."
+    },
+    {
+      "key": "settings.developer.capture.includeScene",
+      "value": "Registra mondo e oggetti"
+    },
+    {
+      "key": "settings.developer.capture.includeScene.tooltip",
+      "value": "Registra il mondo, gli oggetti generati, le luci e tutto ciò che si muove al loro interno."
+    },
+    {
+      "key": "settings.developer.capture.exportGeometry",
+      "value": "Esporta geometria"
+    },
+    {
+      "key": "settings.developer.capture.exportGeometry.tooltip",
+      "value": "Salva mesh, skinning, blendshape, materiali e texture in modo che Blender possa ricostruire la scena. Disattiva per registrare solo il movimento."
+    },
+    {
+      "key": "settings.developer.capture.microphone",
+      "value": "Registra il mio microfono"
+    },
+    {
+      "key": "settings.developer.capture.microphone.tooltip",
+      "value": "Salva il tuo microfono in un file WAV sincronizzato con la cattura."
+    },
+    {
+      "key": "settings.developer.capture.peerMicrophone",
+      "value": "Invia il mio microfono"
+    },
+    {
+      "key": "settings.developer.capture.peerMicrophone.tooltip",
+      "value": "Quando un amministratore del server raccoglie una cattura, o quando consenti a qualcuno di registrarti, include il tuo microfono insieme ai movimenti dell'avatar."
+    },
+    {
+      "key": "settings.developer.capture.maxMinutes",
+      "value": "Durata massima (minuti)"
+    },
+    {
+      "key": "settings.developer.capture.maxMinutes.tooltip",
+      "value": "Interrompe automaticamente la registrazione dopo questo numero di minuti. 0 significa nessun limite."
+    },
+    {
+      "key": "settings.developer.capture.status.title",
+      "value": "Stato"
+    },
+    {
+      "key": "settings.developer.capture.status.idle",
+      "value": "Registrazione non attiva."
+    },
+    {
+      "key": "settings.developer.capture.status.recording",
+      "value": "Registrazione in corso."
+    },
+    {
+      "key": "settings.developer.capture.status.peer",
+      "value": "Registrazione del tuo avatar per un amministratore del server."
+    },
+    {
+      "key": "settings.developer.capture.status.exporting",
+      "value": "Salvataggio di geometria e texture: {0}%"
+    },
+    {
+      "key": "settings.developer.capture.status.done",
+      "value": "Completato. Importa la ripresa in Blender con File > Import > Basis Capture."
+    },
+    {
+      "key": "settings.developer.capture.status.failed",
+      "value": "Cattura non riuscita: {0}"
+    },
+    {
+      "key": "settings.developer.capture.status.stats",
+      "value": "{0}, {1} fotogrammi, {2} attori, {3} MB di movimento, {4} mesh, {5} texture"
+    },
+    {
+      "key": "settings.developer.capture.start",
+      "value": "Avvia cattura"
+    },
+    {
+      "key": "settings.developer.capture.start.tooltip",
+      "value": "Avvia o interrompe la registrazione della scena per Blender."
+    },
+    {
+      "key": "settings.developer.capture.stop",
+      "value": "Interrompi cattura"
+    },
+    {
+      "key": "settings.developer.capture.openFolder",
+      "value": "Apri cartella delle catture"
+    },
+    {
+      "key": "settings.developer.capture.rate",
+      "value": "Frequenza di cattura"
+    },
+    {
+      "key": "settings.developer.capture.rate.tooltip",
+      "value": "Quante volte al secondo vengono registrate le pose. Frequenze più alte danno rallentatori più fluidi in Blender e file più grandi. Ogni fotogramma segue il tuo frame rate."
+    },
+    {
+      "key": "settings.developer.capture.rate.hz",
+      "value": "{0} Hz"
+    },
+    {
+      "key": "settings.developer.capture.rate.every",
+      "value": "Ogni fotogramma"
+    },
+    {
+      "key": "settings.developer.capture.lock",
+      "value": "Blocca la cattura su questo server"
+    },
+    {
+      "key": "settings.developer.capture.unlock",
+      "value": "Sblocca la cattura su questo server"
+    },
+    {
+      "key": "settings.developer.capture.lock.tooltip",
+      "value": "Solo per gli amministratori del server. Finché la cattura è bloccata, nessuno su questo server può registrare scene o avatar, tranne chi ha il permesso basis.capture.record."
+    },
+    {
+      "key": "settings.developer.capture.lock.locked",
+      "value": "La cattura è bloccata su questo server. Chiedi a un amministratore di sbloccarla."
+    },
+    {
+      "key": "settings.developer.capture.lock.bypass",
+      "value": "La cattura è bloccata su questo server, ma i tuoi permessi ti consentono di registrare."
+    },
+    {
+      "key": "settings.developer.capture.lock.open",
+      "value": "Questo server consente la cattura della scena."
+    },
+    {
+      "key": "settings.developer.capture.lock.unsupported",
+      "value": "Questo server non supporta la cattura della scena, quindi la registrazione è disattivata."
+    },
+    {
+      "key": "settings.developer.capture.section.what",
+      "value": "Cosa registrare"
+    },
+    {
+      "key": "settings.developer.capture.section.quality",
+      "value": "Qualità"
+    },
+    {
+      "key": "settings.developer.capture.section.privacy",
+      "value": "Quando registra qualcun altro"
+    },
+    {
+      "key": "settings.developer.capture.consent.title",
+      "value": "Richiesta di registrazione della scena"
+    },
+    {
+      "key": "settings.developer.capture.consent.body",
+      "value": "{0} vuole registrare questa scena per il rendering in Blender, te compreso: il tuo avatar, i suoi movimenti, le espressioni del viso e i movimenti degli occhi. Se lo consenti, anche il tuo client registra il tuo avatar alla massima qualità e glielo invia al termine della registrazione, con il tuo microfono se Invia il mio microfono è attivo. Se rifiuti, non comparirai nella registrazione."
+    },
+    {
+      "key": "settings.developer.capture.consent.allow",
+      "value": "Consenti"
+    },
+    {
+      "key": "settings.developer.capture.consent.decline",
+      "value": "Rifiuta"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy",
+      "value": "Richieste di registrazione"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.tooltip",
+      "value": "Cosa succede quando un amministratore del server chiede di registrarti. Se rifiuti, non comparirai nella registrazione."
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.ask",
+      "value": "Chiedimelo"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.allow",
+      "value": "Consenti sempre"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.decline",
+      "value": "Rifiuta sempre"
+    },
+    {
+      "key": "settings.developer.capture.consent.recording",
+      "value": "Hai consentito a {0} di registrarti. Il tuo avatar viene registrato localmente e gli sarà inviato al termine della registrazione."
+    },
+    {
+      "key": "settings.developer.capture.consent.autoDeclined",
+      "value": "{0} ha chiesto di registrarti e la richiesta è stata rifiutata automaticamente."
+    },
+    {
+      "key": "settings.developer.capture.consent.summary",
+      "value": "Giocatori: {0} hanno accettato, {1} hanno rifiutato, {2} non hanno ancora risposto. Vengono registrati solo i giocatori che accettano."
+    },
+    {
+      "key": "settings.developer.capture.consent.unavailable",
+      "value": "Non è stato possibile chiedere agli altri giocatori, quindi vengono registrati solo te e il mondo."
+    },
+    {
+      "key": "settings.developer.capture.lock.adminsOnly",
+      "value": "Solo gli amministratori del server possono registrare su questo server. Se uno di loro lo fa, prima ti verrà chiesto il consenso."
+    }
+  ]
+}

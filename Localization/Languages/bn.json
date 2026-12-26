@@ -1,0 +1,218 @@
+{
+  "code": "bn",
+  "nativeName": "বাংলা",
+  "entries": [
+    {
+      "key": "settings.developer.capture.title",
+      "value": "সিন ক্যাপচার"
+    },
+    {
+      "key": "settings.developer.capture.includeRemotes",
+      "value": "অন্য খেলোয়াড়দের রেকর্ড করুন"
+    },
+    {
+      "key": "settings.developer.capture.includeRemotes.tooltip",
+      "value": "শুধু নিজের নয়, প্রত্যেক খেলোয়াড়ের অবতার আপনি যেমন দেখেন তেমনই রেকর্ড করুন।"
+    },
+    {
+      "key": "settings.developer.capture.includeScene",
+      "value": "জগৎ ও প্রপ রেকর্ড করুন"
+    },
+    {
+      "key": "settings.developer.capture.includeScene.tooltip",
+      "value": "জগৎ, স্পন করা প্রপ, আলো এবং সেখানে যা কিছু নড়ে সব রেকর্ড করুন।"
+    },
+    {
+      "key": "settings.developer.capture.exportGeometry",
+      "value": "জ্যামিতি এক্সপোর্ট করুন"
+    },
+    {
+      "key": "settings.developer.capture.exportGeometry.tooltip",
+      "value": "মেশ, স্কিনিং, ব্লেন্ড শেপ, ম্যাটেরিয়াল ও টেক্সচার সংরক্ষণ করুন, যাতে Blender-এ সিনটি আবার তৈরি করা যায়। শুধু নড়াচড়া রেকর্ড করতে এটি বন্ধ করুন।"
+    },
+    {
+      "key": "settings.developer.capture.microphone",
+      "value": "আমার মাইক্রোফোন রেকর্ড করুন"
+    },
+    {
+      "key": "settings.developer.capture.microphone.tooltip",
+      "value": "ক্যাপচারের সাথে সময় মিলিয়ে আপনার মাইক্রোফোনের শব্দ একটি WAV ফাইলে সংরক্ষণ করুন।"
+    },
+    {
+      "key": "settings.developer.capture.peerMicrophone",
+      "value": "আমার মাইক্রোফোন পাঠান"
+    },
+    {
+      "key": "settings.developer.capture.peerMicrophone.tooltip",
+      "value": "কোনো সার্ভার অ্যাডমিন ক্যাপচার সংগ্রহ করলে, বা আপনি কাউকে আপনাকে রেকর্ড করার অনুমতি দিলে, অবতারের নড়াচড়ার সাথে আপনার মাইক্রোফোনের শব্দও পাঠান।"
+    },
+    {
+      "key": "settings.developer.capture.maxMinutes",
+      "value": "সর্বোচ্চ দৈর্ঘ্য (মিনিট)"
+    },
+    {
+      "key": "settings.developer.capture.maxMinutes.tooltip",
+      "value": "এত মিনিট পরে রেকর্ডিং নিজে থেকেই বন্ধ হবে। 0 মানে কোনো সীমা নেই।"
+    },
+    {
+      "key": "settings.developer.capture.status.title",
+      "value": "অবস্থা"
+    },
+    {
+      "key": "settings.developer.capture.status.idle",
+      "value": "রেকর্ড হচ্ছে না।"
+    },
+    {
+      "key": "settings.developer.capture.status.recording",
+      "value": "রেকর্ড হচ্ছে।"
+    },
+    {
+      "key": "settings.developer.capture.status.peer",
+      "value": "একজন সার্ভার অ্যাডমিনের জন্য আপনার অবতার রেকর্ড হচ্ছে।"
+    },
+    {
+      "key": "settings.developer.capture.status.exporting",
+      "value": "জ্যামিতি ও টেক্সচার সংরক্ষণ হচ্ছে: {0}%"
+    },
+    {
+      "key": "settings.developer.capture.status.done",
+      "value": "সম্পন্ন হয়েছে। Blender-এ File > Import > Basis Capture থেকে টেকটি ইমপোর্ট করুন।"
+    },
+    {
+      "key": "settings.developer.capture.status.failed",
+      "value": "ক্যাপচার ব্যর্থ হয়েছে: {0}"
+    },
+    {
+      "key": "settings.developer.capture.status.stats",
+      "value": "{0}, {1}টি ফ্রেম, {2}টি অ্যাক্টর, {3} MB মোশন, {4}টি মেশ, {5}টি টেক্সচার"
+    },
+    {
+      "key": "settings.developer.capture.start",
+      "value": "ক্যাপচার শুরু করুন"
+    },
+    {
+      "key": "settings.developer.capture.start.tooltip",
+      "value": "Blender-এর জন্য সিন রেকর্ড করা শুরু বা বন্ধ করুন।"
+    },
+    {
+      "key": "settings.developer.capture.stop",
+      "value": "ক্যাপচার বন্ধ করুন"
+    },
+    {
+      "key": "settings.developer.capture.openFolder",
+      "value": "ক্যাপচার ফোল্ডার খুলুন"
+    },
+    {
+      "key": "settings.developer.capture.rate",
+      "value": "ক্যাপচার রেট"
+    },
+    {
+      "key": "settings.developer.capture.rate.tooltip",
+      "value": "প্রতি সেকেন্ডে কতবার পোজ রেকর্ড হবে। রেট বেশি হলে Blender-এ স্লো মোশন আরও মসৃণ হয়, তবে ফাইলও বড় হয়। “প্রতি ফ্রেম” আপনার ফ্রেম রেট অনুসরণ করে।"
+    },
+    {
+      "key": "settings.developer.capture.rate.hz",
+      "value": "{0} Hz"
+    },
+    {
+      "key": "settings.developer.capture.rate.every",
+      "value": "প্রতি ফ্রেম"
+    },
+    {
+      "key": "settings.developer.capture.lock",
+      "value": "এই সার্ভারে ক্যাপচার লক করুন"
+    },
+    {
+      "key": "settings.developer.capture.unlock",
+      "value": "এই সার্ভারে ক্যাপচার আনলক করুন"
+    },
+    {
+      "key": "settings.developer.capture.lock.tooltip",
+      "value": "শুধু সার্ভার অ্যাডমিনদের জন্য। লক থাকা অবস্থায় এই সার্ভারে কেউ সিন বা অবতার রেকর্ড করতে পারবেন না, শুধু basis.capture.record অনুমতি পাওয়া ব্যক্তিরা ছাড়া।"
+    },
+    {
+      "key": "settings.developer.capture.lock.locked",
+      "value": "এই সার্ভারে ক্যাপচার লক করা আছে। আনলক করতে একজন অ্যাডমিনকে বলুন।"
+    },
+    {
+      "key": "settings.developer.capture.lock.bypass",
+      "value": "এই সার্ভারে ক্যাপচার লক করা আছে, তবে আপনার অনুমতি থাকায় আপনি রেকর্ড করতে পারবেন।"
+    },
+    {
+      "key": "settings.developer.capture.lock.open",
+      "value": "এই সার্ভারে সিন ক্যাপচার করা যায়।"
+    },
+    {
+      "key": "settings.developer.capture.lock.unsupported",
+      "value": "এই সার্ভার সিন ক্যাপচার সমর্থন করে না, তাই রেকর্ডিং বন্ধ আছে।"
+    },
+    {
+      "key": "settings.developer.capture.section.what",
+      "value": "কী রেকর্ড হবে"
+    },
+    {
+      "key": "settings.developer.capture.section.quality",
+      "value": "গুণমান"
+    },
+    {
+      "key": "settings.developer.capture.section.privacy",
+      "value": "অন্য কেউ রেকর্ড করলে"
+    },
+    {
+      "key": "settings.developer.capture.consent.title",
+      "value": "সিন রেকর্ড করার অনুরোধ"
+    },
+    {
+      "key": "settings.developer.capture.consent.body",
+      "value": "{0} Blender-এ রেন্ডার করার জন্য এই সিনটি রেকর্ড করতে চান। এতে আপনিও থাকবেন: আপনার অবতার, তার নড়াচড়া, মুখভঙ্গি ও চোখের নড়াচড়া। অনুমতি দিলে আপনার নিজের ক্লায়েন্টও পূর্ণ মানে আপনার অবতার রেকর্ড করবে এবং তিনি থামালে তাঁকে পাঠিয়ে দেবে। “আমার মাইক্রোফোন পাঠান” চালু থাকলে মাইক্রোফোনের শব্দও যাবে। প্রত্যাখ্যান করলে তাঁর রেকর্ডিং থেকে আপনি বাদ থাকবেন।"
+    },
+    {
+      "key": "settings.developer.capture.consent.allow",
+      "value": "অনুমতি দিন"
+    },
+    {
+      "key": "settings.developer.capture.consent.decline",
+      "value": "প্রত্যাখ্যান"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy",
+      "value": "রেকর্ড করার অনুরোধ"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.tooltip",
+      "value": "কোনো সার্ভার অ্যাডমিন আপনাকে রেকর্ড করতে চাইলে কী হবে। প্রত্যাখ্যান করলে তাঁর রেকর্ডিং থেকে আপনি বাদ থাকবেন।"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.ask",
+      "value": "আমাকে জিজ্ঞাসা করুন"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.allow",
+      "value": "সর্বদা অনুমতি দিন"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.decline",
+      "value": "সর্বদা প্রত্যাখ্যান করুন"
+    },
+    {
+      "key": "settings.developer.capture.consent.recording",
+      "value": "আপনি {0}-কে আপনাকে রেকর্ড করার অনুমতি দিয়েছেন। আপনার অবতার এই ডিভাইসে রেকর্ড হচ্ছে এবং তিনি থামালে তাঁকে পাঠানো হবে।"
+    },
+    {
+      "key": "settings.developer.capture.consent.autoDeclined",
+      "value": "{0} আপনাকে রেকর্ড করতে চেয়েছিলেন, অনুরোধটি স্বয়ংক্রিয়ভাবে প্রত্যাখ্যান করা হয়েছে।"
+    },
+    {
+      "key": "settings.developer.capture.consent.summary",
+      "value": "খেলোয়াড়: {0} জন অনুমতি দিয়েছেন, {1} জন প্রত্যাখ্যান করেছেন, {2} জন এখনো উত্তর দেননি। শুধু যাঁরা অনুমতি দেন তাঁদেরই রেকর্ড করা হয়।"
+    },
+    {
+      "key": "settings.developer.capture.consent.unavailable",
+      "value": "অন্য খেলোয়াড়দের জিজ্ঞাসা করা যায়নি, তাই শুধু আপনাকে ও জগৎটিকে রেকর্ড করা হচ্ছে।"
+    },
+    {
+      "key": "settings.developer.capture.lock.adminsOnly",
+      "value": "এই সার্ভারে শুধু সার্ভার অ্যাডমিনরা রেকর্ড করতে পারেন। কেউ রেকর্ড করতে চাইলে আগে আপনাকে জিজ্ঞাসা করা হবে।"
+    }
+  ]
+}

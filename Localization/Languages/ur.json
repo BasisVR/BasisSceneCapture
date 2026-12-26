@@ -1,0 +1,218 @@
+{
+  "code": "ur",
+  "nativeName": "اردو",
+  "entries": [
+    {
+      "key": "settings.developer.capture.title",
+      "value": "سین کیپچر"
+    },
+    {
+      "key": "settings.developer.capture.includeRemotes",
+      "value": "دوسرے کھلاڑیوں کو ریکارڈ کریں"
+    },
+    {
+      "key": "settings.developer.capture.includeRemotes.tooltip",
+      "value": "صرف اپنا نہیں بلکہ ہر کھلاڑی کا اوتار ویسے ہی ریکارڈ کریں جیسا وہ آپ کو دکھائی دیتا ہے۔"
+    },
+    {
+      "key": "settings.developer.capture.includeScene",
+      "value": "دنیا اور پراپس ریکارڈ کریں"
+    },
+    {
+      "key": "settings.developer.capture.includeScene.tooltip",
+      "value": "دنیا، اسپان شدہ پراپس، روشنیاں اور ان میں حرکت کرنے والی ہر چیز ریکارڈ کریں۔"
+    },
+    {
+      "key": "settings.developer.capture.exportGeometry",
+      "value": "جیومیٹری ایکسپورٹ کریں"
+    },
+    {
+      "key": "settings.developer.capture.exportGeometry.tooltip",
+      "value": "میش، اسکننگ، بلینڈ شیپس، میٹیریلز اور ٹیکسچرز محفوظ کریں تاکہ Blender سین کو دوبارہ بنا سکے۔ صرف حرکت ریکارڈ کرنے کے لیے اسے بند کریں۔"
+    },
+    {
+      "key": "settings.developer.capture.microphone",
+      "value": "میرا مائیکروفون ریکارڈ کریں"
+    },
+    {
+      "key": "settings.developer.capture.microphone.tooltip",
+      "value": "آپ کے مائیکروفون کی آواز کو کیپچر کے ساتھ ہم آہنگ WAV فائل میں محفوظ کریں۔"
+    },
+    {
+      "key": "settings.developer.capture.peerMicrophone",
+      "value": "میرا مائیکروفون بھیجیں"
+    },
+    {
+      "key": "settings.developer.capture.peerMicrophone.tooltip",
+      "value": "جب کوئی سرور ایڈمن کیپچر جمع کرے، یا آپ کسی کو خود کو ریکارڈ کرنے کی اجازت دیں، تو اوتار کی حرکت کے ساتھ آپ کے مائیکروفون کی آواز بھی شامل کریں۔"
+    },
+    {
+      "key": "settings.developer.capture.maxMinutes",
+      "value": "زیادہ سے زیادہ دورانیہ (منٹ)"
+    },
+    {
+      "key": "settings.developer.capture.maxMinutes.tooltip",
+      "value": "اتنے منٹ بعد ریکارڈنگ خود بخود روک دیں۔ 0 کا مطلب ہے کوئی حد نہیں۔"
+    },
+    {
+      "key": "settings.developer.capture.status.title",
+      "value": "حالت"
+    },
+    {
+      "key": "settings.developer.capture.status.idle",
+      "value": "ریکارڈنگ نہیں ہو رہی۔"
+    },
+    {
+      "key": "settings.developer.capture.status.recording",
+      "value": "ریکارڈنگ ہو رہی ہے۔"
+    },
+    {
+      "key": "settings.developer.capture.status.peer",
+      "value": "ایک سرور ایڈمن کے لیے آپ کا اوتار ریکارڈ ہو رہا ہے۔"
+    },
+    {
+      "key": "settings.developer.capture.status.exporting",
+      "value": "جیومیٹری اور ٹیکسچرز محفوظ ہو رہے ہیں: {0}%"
+    },
+    {
+      "key": "settings.developer.capture.status.done",
+      "value": "مکمل ہو گیا۔ Blender میں File > Import > Basis Capture سے ٹیک امپورٹ کریں۔"
+    },
+    {
+      "key": "settings.developer.capture.status.failed",
+      "value": "کیپچر ناکام ہو گیا: {0}"
+    },
+    {
+      "key": "settings.developer.capture.status.stats",
+      "value": "{0}، {1} فریمز، {2} ایکٹرز، {3} MB حرکت، {4} میش، {5} ٹیکسچرز"
+    },
+    {
+      "key": "settings.developer.capture.start",
+      "value": "کیپچر شروع کریں"
+    },
+    {
+      "key": "settings.developer.capture.start.tooltip",
+      "value": "Blender کے لیے سین کی ریکارڈنگ شروع کریں یا روکیں۔"
+    },
+    {
+      "key": "settings.developer.capture.stop",
+      "value": "کیپچر روکیں"
+    },
+    {
+      "key": "settings.developer.capture.openFolder",
+      "value": "کیپچر فولڈر کھولیں"
+    },
+    {
+      "key": "settings.developer.capture.rate",
+      "value": "کیپچر کی شرح"
+    },
+    {
+      "key": "settings.developer.capture.rate.tooltip",
+      "value": "فی سیکنڈ کتنی بار پوز ریکارڈ کیے جاتے ہیں۔ زیادہ شرح سے Blender میں سلو موشن زیادہ ہموار ہوتا ہے اور فائلیں بڑی بنتی ہیں۔ «ہر فریم» آپ کے فریم ریٹ کے مطابق چلتا ہے۔"
+    },
+    {
+      "key": "settings.developer.capture.rate.hz",
+      "value": "{0} Hz"
+    },
+    {
+      "key": "settings.developer.capture.rate.every",
+      "value": "ہر فریم"
+    },
+    {
+      "key": "settings.developer.capture.lock",
+      "value": "اس سرور پر کیپچر لاک کریں"
+    },
+    {
+      "key": "settings.developer.capture.unlock",
+      "value": "اس سرور پر کیپچر ان لاک کریں"
+    },
+    {
+      "key": "settings.developer.capture.lock.tooltip",
+      "value": "صرف سرور ایڈمنز کے لیے۔ لاک ہونے پر اس سرور پر کوئی بھی سین یا اوتار ریکارڈ نہیں کر سکتا، سوائے ان لوگوں کے جنہیں basis.capture.record اجازت دی گئی ہو۔"
+    },
+    {
+      "key": "settings.developer.capture.lock.locked",
+      "value": "اس سرور پر کیپچر لاک ہے۔ اسے ان لاک کرنے کے لیے کسی ایڈمن سے کہیں۔"
+    },
+    {
+      "key": "settings.developer.capture.lock.bypass",
+      "value": "اس سرور پر کیپچر لاک ہے، لیکن آپ کی اجازتیں آپ کو ریکارڈ کرنے دیتی ہیں۔"
+    },
+    {
+      "key": "settings.developer.capture.lock.open",
+      "value": "یہ سرور سین کیپچر کی اجازت دیتا ہے۔"
+    },
+    {
+      "key": "settings.developer.capture.lock.unsupported",
+      "value": "یہ سرور سین کیپچر کو سپورٹ نہیں کرتا، اس لیے ریکارڈنگ بند ہے۔"
+    },
+    {
+      "key": "settings.developer.capture.section.what",
+      "value": "کیا ریکارڈ کرنا ہے"
+    },
+    {
+      "key": "settings.developer.capture.section.quality",
+      "value": "معیار"
+    },
+    {
+      "key": "settings.developer.capture.section.privacy",
+      "value": "جب کوئی اور ریکارڈ کرے"
+    },
+    {
+      "key": "settings.developer.capture.consent.title",
+      "value": "سین ریکارڈ کرنے کی درخواست"
+    },
+    {
+      "key": "settings.developer.capture.consent.body",
+      "value": "{0} نے Blender میں رینڈر کرنے کے لیے اس سین کو ریکارڈ کرنے کی اجازت مانگی ہے۔ اس میں آپ بھی شامل ہیں: آپ کا اوتار، اس کی حرکت، چہرے اور آنکھوں کی حرکات۔ اجازت دینے پر آپ کا اپنا کلائنٹ بھی آپ کے اوتار کو مکمل معیار میں ریکارڈ کرے گا اور ریکارڈنگ رکنے پر انہیں بھیج دے گا۔ اگر «میرا مائیکروفون بھیجیں» آن ہے تو آپ کے مائیکروفون کی آواز بھی بھیجی جائے گی۔ مسترد کرنے پر آپ ان کی ریکارڈنگ میں شامل نہیں ہوں گے۔"
+    },
+    {
+      "key": "settings.developer.capture.consent.allow",
+      "value": "اجازت دیں"
+    },
+    {
+      "key": "settings.developer.capture.consent.decline",
+      "value": "مسترد کریں"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy",
+      "value": "ریکارڈنگ کی درخواستیں"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.tooltip",
+      "value": "جب کوئی سرور ایڈمن آپ کو ریکارڈ کرنے کی اجازت مانگے تو کیا ہو۔ مسترد کرنے پر آپ ان کی ریکارڈنگ میں شامل نہیں ہوں گے۔"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.ask",
+      "value": "مجھ سے پوچھیں"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.allow",
+      "value": "ہمیشہ اجازت دیں"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.decline",
+      "value": "ہمیشہ مسترد کریں"
+    },
+    {
+      "key": "settings.developer.capture.consent.recording",
+      "value": "آپ نے {0} کو خود کو ریکارڈ کرنے کی اجازت دی ہے۔ آپ کا اوتار اسی ڈیوائس پر ریکارڈ ہو رہا ہے اور ریکارڈنگ رکنے پر انہیں بھیج دیا جائے گا۔"
+    },
+    {
+      "key": "settings.developer.capture.consent.autoDeclined",
+      "value": "{0} نے آپ کو ریکارڈ کرنے کی اجازت مانگی اور درخواست خود بخود مسترد کر دی گئی۔"
+    },
+    {
+      "key": "settings.developer.capture.consent.summary",
+      "value": "کھلاڑی: {0} نے اجازت دی، {1} نے مسترد کیا، {2} کا جواب باقی ہے۔ صرف اجازت دینے والے کھلاڑی ریکارڈ کیے جاتے ہیں۔"
+    },
+    {
+      "key": "settings.developer.capture.consent.unavailable",
+      "value": "دوسرے کھلاڑیوں سے پوچھا نہیں جا سکا، اس لیے صرف آپ اور دنیا ریکارڈ ہو رہے ہیں۔"
+    },
+    {
+      "key": "settings.developer.capture.lock.adminsOnly",
+      "value": "اس سرور پر صرف سرور ایڈمن ریکارڈ کر سکتے ہیں۔ اگر کوئی ایڈمن ریکارڈ کرے گا تو پہلے آپ سے پوچھا جائے گا۔"
+    }
+  ]
+}

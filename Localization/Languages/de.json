@@ -1,0 +1,218 @@
+{
+  "code": "de",
+  "nativeName": "Deutsch",
+  "entries": [
+    {
+      "key": "settings.developer.capture.title",
+      "value": "Szenenaufnahme"
+    },
+    {
+      "key": "settings.developer.capture.includeRemotes",
+      "value": "Andere Spieler aufnehmen"
+    },
+    {
+      "key": "settings.developer.capture.includeRemotes.tooltip",
+      "value": "Nimmt den Avatar jedes Spielers so auf, wie du ihn siehst, nicht nur deinen eigenen."
+    },
+    {
+      "key": "settings.developer.capture.includeScene",
+      "value": "Welt und Props aufnehmen"
+    },
+    {
+      "key": "settings.developer.capture.includeScene.tooltip",
+      "value": "Nimmt die Welt, gespawnte Props, Lichter und alles auf, was sich darin bewegt."
+    },
+    {
+      "key": "settings.developer.capture.exportGeometry",
+      "value": "Geometrie exportieren"
+    },
+    {
+      "key": "settings.developer.capture.exportGeometry.tooltip",
+      "value": "Speichert Meshes, Skinning, Blendshapes, Materialien und Texturen, damit Blender die Szene nachbauen kann. Schalte dies aus, um nur Bewegungen aufzunehmen."
+    },
+    {
+      "key": "settings.developer.capture.microphone",
+      "value": "Mein Mikrofon aufnehmen"
+    },
+    {
+      "key": "settings.developer.capture.microphone.tooltip",
+      "value": "Speichert dein Mikrofon in einer WAV-Datei, die zeitlich zur Aufnahme passt."
+    },
+    {
+      "key": "settings.developer.capture.peerMicrophone",
+      "value": "Mein Mikrofon senden"
+    },
+    {
+      "key": "settings.developer.capture.peerMicrophone.tooltip",
+      "value": "Wenn ein Server-Admin eine Aufnahme anfordert oder du jemandem erlaubst, dich aufzunehmen, wird neben den Bewegungen deines Avatars auch dein Mikrofon mitgesendet."
+    },
+    {
+      "key": "settings.developer.capture.maxMinutes",
+      "value": "Maximale Länge (Minuten)"
+    },
+    {
+      "key": "settings.developer.capture.maxMinutes.tooltip",
+      "value": "Beendet die Aufnahme automatisch nach so vielen Minuten. 0 bedeutet kein Limit."
+    },
+    {
+      "key": "settings.developer.capture.status.title",
+      "value": "Status"
+    },
+    {
+      "key": "settings.developer.capture.status.idle",
+      "value": "Keine Aufnahme aktiv."
+    },
+    {
+      "key": "settings.developer.capture.status.recording",
+      "value": "Aufnahme läuft."
+    },
+    {
+      "key": "settings.developer.capture.status.peer",
+      "value": "Dein Avatar wird für einen Server-Admin aufgenommen."
+    },
+    {
+      "key": "settings.developer.capture.status.exporting",
+      "value": "Geometrie und Texturen werden gespeichert: {0} %"
+    },
+    {
+      "key": "settings.developer.capture.status.done",
+      "value": "Fertig. Importiere die Aufnahme in Blender über Datei > Importieren > Basis Capture."
+    },
+    {
+      "key": "settings.developer.capture.status.failed",
+      "value": "Aufnahme fehlgeschlagen: {0}"
+    },
+    {
+      "key": "settings.developer.capture.status.stats",
+      "value": "{0}, {1} Frames, {2} Akteure, {3} MB Bewegungsdaten, {4} Meshes, {5} Texturen"
+    },
+    {
+      "key": "settings.developer.capture.start",
+      "value": "Aufnahme starten"
+    },
+    {
+      "key": "settings.developer.capture.start.tooltip",
+      "value": "Startet oder beendet die Aufnahme der Szene für Blender."
+    },
+    {
+      "key": "settings.developer.capture.stop",
+      "value": "Aufnahme beenden"
+    },
+    {
+      "key": "settings.developer.capture.openFolder",
+      "value": "Aufnahmeordner öffnen"
+    },
+    {
+      "key": "settings.developer.capture.rate",
+      "value": "Aufnahmerate"
+    },
+    {
+      "key": "settings.developer.capture.rate.tooltip",
+      "value": "Wie oft pro Sekunde Posen aufgenommen werden. Höhere Raten ergeben flüssigere Zeitlupen in Blender und größere Dateien. „Jeder Frame“ folgt deiner Bildrate."
+    },
+    {
+      "key": "settings.developer.capture.rate.hz",
+      "value": "{0} Hz"
+    },
+    {
+      "key": "settings.developer.capture.rate.every",
+      "value": "Jeder Frame"
+    },
+    {
+      "key": "settings.developer.capture.lock",
+      "value": "Aufnahme auf diesem Server sperren"
+    },
+    {
+      "key": "settings.developer.capture.unlock",
+      "value": "Aufnahme auf diesem Server entsperren"
+    },
+    {
+      "key": "settings.developer.capture.lock.tooltip",
+      "value": "Nur für Server-Admins. Solange die Sperre aktiv ist, kann niemand auf diesem Server Szenen oder Avatare aufnehmen, außer Personen mit der Berechtigung basis.capture.record."
+    },
+    {
+      "key": "settings.developer.capture.lock.locked",
+      "value": "Die Aufnahme ist auf diesem Server gesperrt. Bitte einen Admin, sie zu entsperren."
+    },
+    {
+      "key": "settings.developer.capture.lock.bypass",
+      "value": "Die Aufnahme ist auf diesem Server gesperrt, aber mit deinen Berechtigungen darfst du trotzdem aufnehmen."
+    },
+    {
+      "key": "settings.developer.capture.lock.open",
+      "value": "Dieser Server erlaubt Szenenaufnahmen."
+    },
+    {
+      "key": "settings.developer.capture.lock.unsupported",
+      "value": "Dieser Server unterstützt keine Szenenaufnahmen, daher ist die Aufnahme deaktiviert."
+    },
+    {
+      "key": "settings.developer.capture.section.what",
+      "value": "Was aufgenommen wird"
+    },
+    {
+      "key": "settings.developer.capture.section.quality",
+      "value": "Qualität"
+    },
+    {
+      "key": "settings.developer.capture.section.privacy",
+      "value": "Wenn jemand anderes aufnimmt"
+    },
+    {
+      "key": "settings.developer.capture.consent.title",
+      "value": "Anfrage zur Szenenaufnahme"
+    },
+    {
+      "key": "settings.developer.capture.consent.body",
+      "value": "{0} möchte diese Szene aufnehmen, um sie in Blender zu rendern. Das schließt dich ein: deinen Avatar, seine Bewegungen sowie Gesichts- und Augenbewegungen. Wenn du zustimmst, nimmt auch dein eigener Client deinen Avatar in voller Qualität auf und sendet die Aufnahme an diese Person, sobald sie aufhört, samt deinem Mikrofon, falls „Mein Mikrofon senden“ aktiviert ist. Wenn du ablehnst, bist du in der Aufnahme nicht enthalten."
+    },
+    {
+      "key": "settings.developer.capture.consent.allow",
+      "value": "Erlauben"
+    },
+    {
+      "key": "settings.developer.capture.consent.decline",
+      "value": "Ablehnen"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy",
+      "value": "Aufnahmeanfragen"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.tooltip",
+      "value": "Was passiert, wenn ein Server-Admin dich aufnehmen möchte. Wenn du ablehnst, bist du in der Aufnahme nicht enthalten."
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.ask",
+      "value": "Nachfragen"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.allow",
+      "value": "Immer erlauben"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.decline",
+      "value": "Immer ablehnen"
+    },
+    {
+      "key": "settings.developer.capture.consent.recording",
+      "value": "Du hast {0} erlaubt, dich aufzunehmen. Dein Avatar wird lokal aufgenommen und die Aufnahme nach dem Ende an diese Person gesendet."
+    },
+    {
+      "key": "settings.developer.capture.consent.autoDeclined",
+      "value": "{0} wollte dich aufnehmen. Die Anfrage wurde automatisch abgelehnt."
+    },
+    {
+      "key": "settings.developer.capture.consent.summary",
+      "value": "Spieler: {0} erlaubt, {1} abgelehnt, {2} noch ohne Antwort. Nur Spieler, die zustimmen, werden aufgenommen."
+    },
+    {
+      "key": "settings.developer.capture.consent.unavailable",
+      "value": "Andere Spieler konnten nicht gefragt werden, daher werden nur du und die Welt aufgenommen."
+    },
+    {
+      "key": "settings.developer.capture.lock.adminsOnly",
+      "value": "Auf diesem Server können nur Server-Admins aufnehmen. Wenn das jemand tut, wirst du vorher gefragt."
+    }
+  ]
+}

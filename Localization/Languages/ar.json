@@ -1,0 +1,218 @@
+{
+  "code": "ar",
+  "nativeName": "العربية",
+  "entries": [
+    {
+      "key": "settings.developer.capture.title",
+      "value": "تسجيل المشهد"
+    },
+    {
+      "key": "settings.developer.capture.includeRemotes",
+      "value": "تسجيل اللاعبين الآخرين"
+    },
+    {
+      "key": "settings.developer.capture.includeRemotes.tooltip",
+      "value": "سجّل أفاتار كل لاعب كما تراه، وليس أفاتارك فقط."
+    },
+    {
+      "key": "settings.developer.capture.includeScene",
+      "value": "تسجيل العالم والمجسمات"
+    },
+    {
+      "key": "settings.developer.capture.includeScene.tooltip",
+      "value": "سجّل العالم والمجسمات المستحضرة والأضواء وكل ما يتحرك فيها."
+    },
+    {
+      "key": "settings.developer.capture.exportGeometry",
+      "value": "تصدير الهندسة"
+    },
+    {
+      "key": "settings.developer.capture.exportGeometry.tooltip",
+      "value": "احفظ الشبكات والربط بالعظام وأشكال المزج والخامات والأنسجة ليتمكن Blender من إعادة بناء المشهد. أوقفه لتسجيل الحركة فقط."
+    },
+    {
+      "key": "settings.developer.capture.microphone",
+      "value": "تسجيل الميكروفون الخاص بي"
+    },
+    {
+      "key": "settings.developer.capture.microphone.tooltip",
+      "value": "احفظ صوت الميكروفون في ملف WAV متزامن مع التسجيل."
+    },
+    {
+      "key": "settings.developer.capture.peerMicrophone",
+      "value": "إرسال الميكروفون الخاص بي"
+    },
+    {
+      "key": "settings.developer.capture.peerMicrophone.tooltip",
+      "value": "عندما يجمع مشرف الخادم تسجيلًا، أو تسمح لشخص بتسجيلك، أرفق صوت الميكروفون مع حركة أفاتارك."
+    },
+    {
+      "key": "settings.developer.capture.maxMinutes",
+      "value": "أقصى مدة (بالدقائق)"
+    },
+    {
+      "key": "settings.developer.capture.maxMinutes.tooltip",
+      "value": "أوقف التسجيل تلقائيًا بعد هذا العدد من الدقائق. القيمة 0 تعني بلا حد."
+    },
+    {
+      "key": "settings.developer.capture.status.title",
+      "value": "الحالة"
+    },
+    {
+      "key": "settings.developer.capture.status.idle",
+      "value": "لا يوجد تسجيل."
+    },
+    {
+      "key": "settings.developer.capture.status.recording",
+      "value": "جارٍ التسجيل."
+    },
+    {
+      "key": "settings.developer.capture.status.peer",
+      "value": "جارٍ تسجيل أفاتارك لصالح مشرف الخادم."
+    },
+    {
+      "key": "settings.developer.capture.status.exporting",
+      "value": "جارٍ حفظ الهندسة والأنسجة: {0}%"
+    },
+    {
+      "key": "settings.developer.capture.status.done",
+      "value": "اكتمل التسجيل. استورده في Blender من File > Import > Basis Capture."
+    },
+    {
+      "key": "settings.developer.capture.status.failed",
+      "value": "فشل التسجيل: {0}"
+    },
+    {
+      "key": "settings.developer.capture.status.stats",
+      "value": "{0}، الإطارات: {1}، العناصر المسجّلة: {2}، بيانات الحركة: {3} ميغابايت، الشبكات: {4}، الأنسجة: {5}"
+    },
+    {
+      "key": "settings.developer.capture.start",
+      "value": "بدء التسجيل"
+    },
+    {
+      "key": "settings.developer.capture.start.tooltip",
+      "value": "ابدأ تسجيل المشهد لبرنامج Blender أو أوقفه."
+    },
+    {
+      "key": "settings.developer.capture.stop",
+      "value": "إيقاف التسجيل"
+    },
+    {
+      "key": "settings.developer.capture.openFolder",
+      "value": "فتح مجلد التسجيلات"
+    },
+    {
+      "key": "settings.developer.capture.rate",
+      "value": "معدل التسجيل"
+    },
+    {
+      "key": "settings.developer.capture.rate.tooltip",
+      "value": "عدد مرات تسجيل الوضعيات في الثانية. المعدلات الأعلى تعطي حركة بطيئة أكثر سلاسة في Blender وملفات أكبر. خيار «كل إطار» يتبع معدل الإطارات لديك."
+    },
+    {
+      "key": "settings.developer.capture.rate.hz",
+      "value": "{0} هرتز"
+    },
+    {
+      "key": "settings.developer.capture.rate.every",
+      "value": "كل إطار"
+    },
+    {
+      "key": "settings.developer.capture.lock",
+      "value": "قفل التسجيل على هذا الخادم"
+    },
+    {
+      "key": "settings.developer.capture.unlock",
+      "value": "إلغاء قفل التسجيل على هذا الخادم"
+    },
+    {
+      "key": "settings.developer.capture.lock.tooltip",
+      "value": "لمشرفي الخادم فقط. أثناء القفل، لا يمكن لأحد على هذا الخادم تسجيل المشاهد أو الأفاتارات، باستثناء من مُنحوا الإذن basis.capture.record."
+    },
+    {
+      "key": "settings.developer.capture.lock.locked",
+      "value": "التسجيل مقفل على هذا الخادم. اطلب من أحد المشرفين إلغاء قفله."
+    },
+    {
+      "key": "settings.developer.capture.lock.bypass",
+      "value": "التسجيل مقفل على هذا الخادم، لكن أذوناتك تسمح لك بالتسجيل."
+    },
+    {
+      "key": "settings.developer.capture.lock.open",
+      "value": "يسمح هذا الخادم بتسجيل المشهد."
+    },
+    {
+      "key": "settings.developer.capture.lock.unsupported",
+      "value": "لا يدعم هذا الخادم تسجيل المشهد، لذلك التسجيل متوقف."
+    },
+    {
+      "key": "settings.developer.capture.section.what",
+      "value": "ما الذي يُسجَّل"
+    },
+    {
+      "key": "settings.developer.capture.section.quality",
+      "value": "الجودة"
+    },
+    {
+      "key": "settings.developer.capture.section.privacy",
+      "value": "عندما يسجّل شخص آخر"
+    },
+    {
+      "key": "settings.developer.capture.consent.title",
+      "value": "طلب تسجيل المشهد"
+    },
+    {
+      "key": "settings.developer.capture.consent.body",
+      "value": "يريد {0} تسجيل هذا المشهد لتصييره في Blender، بما في ذلك أنت: أفاتارك وحركته وتعابير وجهه وحركة عينيه. إذا سمحت بذلك، فسيسجّل عميلك أيضًا أفاتارك بالجودة الكاملة ويرسله إلى صاحب الطلب عند إيقاف التسجيل، مع صوت الميكروفون إذا كان خيار «إرسال الميكروفون الخاص بي» مفعّلًا. إذا رفضت، فلن تظهر في التسجيل."
+    },
+    {
+      "key": "settings.developer.capture.consent.allow",
+      "value": "سماح"
+    },
+    {
+      "key": "settings.developer.capture.consent.decline",
+      "value": "رفض"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy",
+      "value": "طلبات التسجيل"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.tooltip",
+      "value": "ما يحدث عندما يطلب مشرف الخادم تسجيلك. إذا رفضت، فلن تظهر في التسجيل."
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.ask",
+      "value": "اسألني"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.allow",
+      "value": "السماح دائمًا"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.decline",
+      "value": "الرفض دائمًا"
+    },
+    {
+      "key": "settings.developer.capture.consent.recording",
+      "value": "لقد سمحت للاعب {0} بتسجيلك. يجري تسجيل أفاتارك محليًا، وسيُرسل إلى هذا اللاعب عند إيقاف التسجيل."
+    },
+    {
+      "key": "settings.developer.capture.consent.autoDeclined",
+      "value": "طلب {0} تسجيلك، وتم رفض الطلب تلقائيًا."
+    },
+    {
+      "key": "settings.developer.capture.consent.summary",
+      "value": "اللاعبون: سمح {0}، رفض {1}، لم يُجب بعد {2}. لا يُسجَّل إلا اللاعبون الذين سمحوا بذلك."
+    },
+    {
+      "key": "settings.developer.capture.consent.unavailable",
+      "value": "تعذّر سؤال اللاعبين الآخرين، لذلك يقتصر التسجيل عليك وعلى العالم."
+    },
+    {
+      "key": "settings.developer.capture.lock.adminsOnly",
+      "value": "التسجيل على هذا الخادم متاح للمشرفين فقط. إذا أراد أحدهم التسجيل، فستُسأل أولًا."
+    }
+  ]
+}

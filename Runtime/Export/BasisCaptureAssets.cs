@@ -66,6 +66,35 @@ namespace Basis.Capture
             }
         }
         public int MeshCount => meshes.Count;
+        public int FailedMeshCount
+        {
+            get
+            {
+                int failed = 0;
+                foreach (MeshEntry m in meshes)
+                {
+                    if (m.failed)
+                    {
+                        failed++;
+                    }
+                }
+                return failed;
+            }
+        }
+        public string FirstMeshFailure
+        {
+            get
+            {
+                foreach (MeshEntry m in meshes)
+                {
+                    if (m.failed)
+                    {
+                        return m.name + ": " + m.warning;
+                    }
+                }
+                return null;
+            }
+        }
         public int TextureCount => textures.Count;
         public int MeshFor(Renderer r)
         {

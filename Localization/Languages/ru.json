@@ -1,0 +1,218 @@
+{
+  "code": "ru",
+  "nativeName": "Русский",
+  "entries": [
+    {
+      "key": "settings.developer.capture.title",
+      "value": "Запись сцены"
+    },
+    {
+      "key": "settings.developer.capture.includeRemotes",
+      "value": "Записывать других игроков"
+    },
+    {
+      "key": "settings.developer.capture.includeRemotes.tooltip",
+      "value": "Записывать аватары всех игроков такими, какими вы их видите, а не только свой."
+    },
+    {
+      "key": "settings.developer.capture.includeScene",
+      "value": "Записывать мир и пропы"
+    },
+    {
+      "key": "settings.developer.capture.includeScene.tooltip",
+      "value": "Записывать мир, созданные пропы, источники света и всё, что в них движется."
+    },
+    {
+      "key": "settings.developer.capture.exportGeometry",
+      "value": "Экспортировать геометрию"
+    },
+    {
+      "key": "settings.developer.capture.exportGeometry.tooltip",
+      "value": "Сохранять меши, скиннинг, блендшейпы, материалы и текстуры, чтобы Blender мог воссоздать сцену. Отключите, чтобы записывать только движение."
+    },
+    {
+      "key": "settings.developer.capture.microphone",
+      "value": "Записывать мой микрофон"
+    },
+    {
+      "key": "settings.developer.capture.microphone.tooltip",
+      "value": "Сохранять звук вашего микрофона в файл WAV, синхронизированный с записью."
+    },
+    {
+      "key": "settings.developer.capture.peerMicrophone",
+      "value": "Отправлять мой микрофон"
+    },
+    {
+      "key": "settings.developer.capture.peerMicrophone.tooltip",
+      "value": "Когда администратор сервера собирает запись или вы разрешаете кому-то записывать вас, добавлять к движению аватара звук вашего микрофона."
+    },
+    {
+      "key": "settings.developer.capture.maxMinutes",
+      "value": "Максимальная длительность (мин)"
+    },
+    {
+      "key": "settings.developer.capture.maxMinutes.tooltip",
+      "value": "Автоматически останавливать запись через указанное число минут. 0 означает без ограничения."
+    },
+    {
+      "key": "settings.developer.capture.status.title",
+      "value": "Статус"
+    },
+    {
+      "key": "settings.developer.capture.status.idle",
+      "value": "Запись не ведётся."
+    },
+    {
+      "key": "settings.developer.capture.status.recording",
+      "value": "Идёт запись."
+    },
+    {
+      "key": "settings.developer.capture.status.peer",
+      "value": "Ваш аватар записывается для администратора сервера."
+    },
+    {
+      "key": "settings.developer.capture.status.exporting",
+      "value": "Сохранение геометрии и текстур: {0}%"
+    },
+    {
+      "key": "settings.developer.capture.status.done",
+      "value": "Готово. Импортируйте запись в Blender через File > Import > Basis Capture."
+    },
+    {
+      "key": "settings.developer.capture.status.failed",
+      "value": "Не удалось выполнить запись: {0}"
+    },
+    {
+      "key": "settings.developer.capture.status.stats",
+      "value": "{0}, кадров: {1}, участников: {2}, движение: {3} МБ, мешей: {4}, текстур: {5}"
+    },
+    {
+      "key": "settings.developer.capture.start",
+      "value": "Начать запись"
+    },
+    {
+      "key": "settings.developer.capture.start.tooltip",
+      "value": "Начать или остановить запись сцены для Blender."
+    },
+    {
+      "key": "settings.developer.capture.stop",
+      "value": "Остановить запись"
+    },
+    {
+      "key": "settings.developer.capture.openFolder",
+      "value": "Открыть папку с записями"
+    },
+    {
+      "key": "settings.developer.capture.rate",
+      "value": "Частота записи"
+    },
+    {
+      "key": "settings.developer.capture.rate.tooltip",
+      "value": "Сколько раз в секунду записываются позы. Чем выше частота, тем плавнее замедленное движение в Blender и тем больше файлы. «Каждый кадр» следует вашей частоте кадров."
+    },
+    {
+      "key": "settings.developer.capture.rate.hz",
+      "value": "{0} Гц"
+    },
+    {
+      "key": "settings.developer.capture.rate.every",
+      "value": "Каждый кадр"
+    },
+    {
+      "key": "settings.developer.capture.lock",
+      "value": "Запретить запись на этом сервере"
+    },
+    {
+      "key": "settings.developer.capture.unlock",
+      "value": "Разрешить запись на этом сервере"
+    },
+    {
+      "key": "settings.developer.capture.lock.tooltip",
+      "value": "Только для администраторов сервера. Пока действует запрет, никто на этом сервере не может записывать сцены и аватары, кроме тех, кому выдано разрешение basis.capture.record."
+    },
+    {
+      "key": "settings.developer.capture.lock.locked",
+      "value": "Запись на этом сервере запрещена. Попросите администратора её разрешить."
+    },
+    {
+      "key": "settings.developer.capture.lock.bypass",
+      "value": "Запись на этом сервере запрещена, но ваши разрешения позволяют вам записывать."
+    },
+    {
+      "key": "settings.developer.capture.lock.open",
+      "value": "Этот сервер разрешает запись сцены."
+    },
+    {
+      "key": "settings.developer.capture.lock.unsupported",
+      "value": "Этот сервер не поддерживает запись сцены, поэтому она отключена."
+    },
+    {
+      "key": "settings.developer.capture.section.what",
+      "value": "Что записывать"
+    },
+    {
+      "key": "settings.developer.capture.section.quality",
+      "value": "Качество"
+    },
+    {
+      "key": "settings.developer.capture.section.privacy",
+      "value": "Когда записывает кто-то другой"
+    },
+    {
+      "key": "settings.developer.capture.consent.title",
+      "value": "Запрос на запись сцены"
+    },
+    {
+      "key": "settings.developer.capture.consent.body",
+      "value": "{0} хочет записать эту сцену для рендеринга в Blender, включая вас: ваш аватар, его движения, мимику и движения глаз. Если вы разрешите, ваш клиент тоже запишет ваш аватар в полном качестве и отправит запись этому игроку, когда он остановит съёмку, вместе со звуком микрофона, если включён параметр «Отправлять мой микрофон». Если вы отклоните запрос, вас не будет в этой записи."
+    },
+    {
+      "key": "settings.developer.capture.consent.allow",
+      "value": "Разрешить"
+    },
+    {
+      "key": "settings.developer.capture.consent.decline",
+      "value": "Отклонить"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy",
+      "value": "Запросы на запись"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.tooltip",
+      "value": "Что происходит, когда администратор сервера просит разрешения записать вас. Если вы отклоните запрос, вас не будет в записи."
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.ask",
+      "value": "Спрашивать меня"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.allow",
+      "value": "Всегда разрешать"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.decline",
+      "value": "Всегда отклонять"
+    },
+    {
+      "key": "settings.developer.capture.consent.recording",
+      "value": "Вы разрешили игроку {0} записывать вас. Ваш аватар записывается локально, и запись будет отправлена этому игроку, когда он остановит съёмку."
+    },
+    {
+      "key": "settings.developer.capture.consent.autoDeclined",
+      "value": "{0} просит разрешения записать вас. Запрос отклонён автоматически."
+    },
+    {
+      "key": "settings.developer.capture.consent.summary",
+      "value": "Игроки: разрешили: {0}, отклонили: {1}, ещё не ответили: {2}. Записываются только те, кто разрешил."
+    },
+    {
+      "key": "settings.developer.capture.consent.unavailable",
+      "value": "Не удалось запросить согласие других игроков, поэтому записываются только вы и мир."
+    },
+    {
+      "key": "settings.developer.capture.lock.adminsOnly",
+      "value": "На этом сервере запись доступна только администраторам. Если кто-то из них начнёт запись, вас сначала спросят."
+    }
+  ]
+}

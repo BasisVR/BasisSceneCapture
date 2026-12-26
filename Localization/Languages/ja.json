@@ -1,0 +1,218 @@
+{
+  "code": "ja",
+  "nativeName": "日本語",
+  "entries": [
+    {
+      "key": "settings.developer.capture.title",
+      "value": "シーンキャプチャ"
+    },
+    {
+      "key": "settings.developer.capture.includeRemotes",
+      "value": "他のプレイヤーを記録"
+    },
+    {
+      "key": "settings.developer.capture.includeRemotes.tooltip",
+      "value": "自分だけでなく、すべてのプレイヤーのアバターを見えているとおりに記録します。"
+    },
+    {
+      "key": "settings.developer.capture.includeScene",
+      "value": "ワールドとプロップを記録"
+    },
+    {
+      "key": "settings.developer.capture.includeScene.tooltip",
+      "value": "ワールド、スポーンしたプロップ、ライト、その中で動くものをすべて記録します。"
+    },
+    {
+      "key": "settings.developer.capture.exportGeometry",
+      "value": "ジオメトリを書き出す"
+    },
+    {
+      "key": "settings.developer.capture.exportGeometry.tooltip",
+      "value": "Blender でシーンを再現できるように、メッシュ、スキニング、ブレンドシェイプ、マテリアル、テクスチャを保存します。オフにすると動きだけを記録します。"
+    },
+    {
+      "key": "settings.developer.capture.microphone",
+      "value": "自分のマイクを録音"
+    },
+    {
+      "key": "settings.developer.capture.microphone.tooltip",
+      "value": "キャプチャとタイミングを合わせて、マイクの音声を WAV ファイルに保存します。"
+    },
+    {
+      "key": "settings.developer.capture.peerMicrophone",
+      "value": "自分のマイクを送信"
+    },
+    {
+      "key": "settings.developer.capture.peerMicrophone.tooltip",
+      "value": "サーバー管理者がキャプチャを収集するとき、または他の人に記録を許可したときに、アバターの動きと一緒にマイクの音声も送ります。"
+    },
+    {
+      "key": "settings.developer.capture.maxMinutes",
+      "value": "最大の長さ（分）"
+    },
+    {
+      "key": "settings.developer.capture.maxMinutes.tooltip",
+      "value": "この分数が経過すると自動的に記録を停止します。0 にすると無制限です。"
+    },
+    {
+      "key": "settings.developer.capture.status.title",
+      "value": "状態"
+    },
+    {
+      "key": "settings.developer.capture.status.idle",
+      "value": "記録していません。"
+    },
+    {
+      "key": "settings.developer.capture.status.recording",
+      "value": "記録中です。"
+    },
+    {
+      "key": "settings.developer.capture.status.peer",
+      "value": "サーバー管理者のためにあなたのアバターを記録しています。"
+    },
+    {
+      "key": "settings.developer.capture.status.exporting",
+      "value": "ジオメトリとテクスチャを保存中: {0}%"
+    },
+    {
+      "key": "settings.developer.capture.status.done",
+      "value": "完了しました。Blender の「ファイル > インポート > Basis Capture」からテイクを読み込んでください。"
+    },
+    {
+      "key": "settings.developer.capture.status.failed",
+      "value": "キャプチャに失敗しました: {0}"
+    },
+    {
+      "key": "settings.developer.capture.status.stats",
+      "value": "{0}、{1} フレーム、アクター {2}、モーション {3} MB、メッシュ {4}、テクスチャ {5}"
+    },
+    {
+      "key": "settings.developer.capture.start",
+      "value": "キャプチャを開始"
+    },
+    {
+      "key": "settings.developer.capture.start.tooltip",
+      "value": "Blender 用のシーン記録を開始または停止します。"
+    },
+    {
+      "key": "settings.developer.capture.stop",
+      "value": "キャプチャを停止"
+    },
+    {
+      "key": "settings.developer.capture.openFolder",
+      "value": "キャプチャフォルダーを開く"
+    },
+    {
+      "key": "settings.developer.capture.rate",
+      "value": "キャプチャレート"
+    },
+    {
+      "key": "settings.developer.capture.rate.tooltip",
+      "value": "1 秒間にポーズを記録する回数です。高くすると Blender でのスローモーションが滑らかになりますが、ファイルは大きくなります。「毎フレーム」はフレームレートに合わせます。"
+    },
+    {
+      "key": "settings.developer.capture.rate.hz",
+      "value": "{0} Hz"
+    },
+    {
+      "key": "settings.developer.capture.rate.every",
+      "value": "毎フレーム"
+    },
+    {
+      "key": "settings.developer.capture.lock",
+      "value": "このサーバーでのキャプチャをロック"
+    },
+    {
+      "key": "settings.developer.capture.unlock",
+      "value": "このサーバーでのキャプチャのロックを解除"
+    },
+    {
+      "key": "settings.developer.capture.lock.tooltip",
+      "value": "サーバー管理者専用です。ロック中は、basis.capture.record 権限を与えられた人を除き、このサーバーでは誰もシーンやアバターを記録できません。"
+    },
+    {
+      "key": "settings.developer.capture.lock.locked",
+      "value": "このサーバーではキャプチャがロックされています。管理者に解除を依頼してください。"
+    },
+    {
+      "key": "settings.developer.capture.lock.bypass",
+      "value": "このサーバーではキャプチャがロックされていますが、あなたの権限では記録できます。"
+    },
+    {
+      "key": "settings.developer.capture.lock.open",
+      "value": "このサーバーではシーンキャプチャが許可されています。"
+    },
+    {
+      "key": "settings.developer.capture.lock.unsupported",
+      "value": "このサーバーはシーンキャプチャに対応していないため、記録はオフです。"
+    },
+    {
+      "key": "settings.developer.capture.section.what",
+      "value": "記録する内容"
+    },
+    {
+      "key": "settings.developer.capture.section.quality",
+      "value": "品質"
+    },
+    {
+      "key": "settings.developer.capture.section.privacy",
+      "value": "他の人が記録するとき"
+    },
+    {
+      "key": "settings.developer.capture.consent.title",
+      "value": "シーン記録のリクエスト"
+    },
+    {
+      "key": "settings.developer.capture.consent.body",
+      "value": "{0} さんが、Blender でのレンダリング用にこのシーンを記録しようとしています。あなたのアバターとその動き、表情、目の動きも含まれます。許可すると、あなたのクライアントでもアバターを最高品質で記録し、相手が停止したときに送信します。「自分のマイクを送信」がオンの場合は、マイクの音声も送られます。拒否すると、相手の記録にあなたは含まれません。"
+    },
+    {
+      "key": "settings.developer.capture.consent.allow",
+      "value": "許可"
+    },
+    {
+      "key": "settings.developer.capture.consent.decline",
+      "value": "拒否"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy",
+      "value": "記録のリクエスト"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.tooltip",
+      "value": "サーバー管理者があなたの記録を求めたときの動作です。拒否すると、相手の記録にあなたは含まれません。"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.ask",
+      "value": "確認する"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.allow",
+      "value": "常に許可"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.decline",
+      "value": "常に拒否"
+    },
+    {
+      "key": "settings.developer.capture.consent.recording",
+      "value": "{0} さんによる記録を許可しました。アバターはこの端末で記録されており、相手が停止したときに送信されます。"
+    },
+    {
+      "key": "settings.developer.capture.consent.autoDeclined",
+      "value": "{0} さんからの記録リクエストを自動的に拒否しました。"
+    },
+    {
+      "key": "settings.developer.capture.consent.summary",
+      "value": "プレイヤー: 許可 {0}、拒否 {1}、未回答 {2}。許可したプレイヤーだけが記録されます。"
+    },
+    {
+      "key": "settings.developer.capture.consent.unavailable",
+      "value": "他のプレイヤーに確認できなかったため、あなたとワールドだけを記録しています。"
+    },
+    {
+      "key": "settings.developer.capture.lock.adminsOnly",
+      "value": "このサーバーで記録できるのはサーバー管理者だけです。記録が行われる場合は、先にあなたに確認します。"
+    }
+  ]
+}
