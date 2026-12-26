@@ -1,0 +1,218 @@
+{
+  "code": "nl",
+  "nativeName": "Nederlands",
+  "entries": [
+    {
+      "key": "settings.developer.capture.title",
+      "value": "Scèneopname"
+    },
+    {
+      "key": "settings.developer.capture.includeRemotes",
+      "value": "Andere spelers opnemen"
+    },
+    {
+      "key": "settings.developer.capture.includeRemotes.tooltip",
+      "value": "Neem de avatar van elke speler op zoals jij die ziet, niet alleen die van jezelf."
+    },
+    {
+      "key": "settings.developer.capture.includeScene",
+      "value": "Wereld en props opnemen"
+    },
+    {
+      "key": "settings.developer.capture.includeScene.tooltip",
+      "value": "Neem de wereld, gespawnde props, lichten en alles wat daarin beweegt op."
+    },
+    {
+      "key": "settings.developer.capture.exportGeometry",
+      "value": "Geometrie exporteren"
+    },
+    {
+      "key": "settings.developer.capture.exportGeometry.tooltip",
+      "value": "Sla meshes, skinning, blend shapes, materialen en texturen op zodat Blender de scène kan nabouwen. Zet dit uit om alleen beweging op te nemen."
+    },
+    {
+      "key": "settings.developer.capture.microphone",
+      "value": "Mijn microfoon opnemen"
+    },
+    {
+      "key": "settings.developer.capture.microphone.tooltip",
+      "value": "Sla je microfoon op in een WAV-bestand dat gelijkloopt met de opname."
+    },
+    {
+      "key": "settings.developer.capture.peerMicrophone",
+      "value": "Mijn microfoon meesturen"
+    },
+    {
+      "key": "settings.developer.capture.peerMicrophone.tooltip",
+      "value": "Als een serverbeheerder een opname verzamelt, of als je iemand toestaat jou op te nemen, wordt je microfoon meegestuurd met de bewegingen van je avatar."
+    },
+    {
+      "key": "settings.developer.capture.maxMinutes",
+      "value": "Maximale lengte (minuten)"
+    },
+    {
+      "key": "settings.developer.capture.maxMinutes.tooltip",
+      "value": "Stop de opname automatisch na dit aantal minuten. 0 betekent geen limiet."
+    },
+    {
+      "key": "settings.developer.capture.status.title",
+      "value": "Status"
+    },
+    {
+      "key": "settings.developer.capture.status.idle",
+      "value": "Er wordt niet opgenomen."
+    },
+    {
+      "key": "settings.developer.capture.status.recording",
+      "value": "Bezig met opnemen."
+    },
+    {
+      "key": "settings.developer.capture.status.peer",
+      "value": "Je avatar wordt opgenomen voor een serverbeheerder."
+    },
+    {
+      "key": "settings.developer.capture.status.exporting",
+      "value": "Geometrie en texturen opslaan: {0}%"
+    },
+    {
+      "key": "settings.developer.capture.status.done",
+      "value": "Klaar. Importeer de opname in Blender via File > Import > Basis Capture."
+    },
+    {
+      "key": "settings.developer.capture.status.failed",
+      "value": "Opname mislukt: {0}"
+    },
+    {
+      "key": "settings.developer.capture.status.stats",
+      "value": "{0}, {1} frames, {2} actoren, {3} MB aan beweging, {4} meshes, {5} texturen"
+    },
+    {
+      "key": "settings.developer.capture.start",
+      "value": "Opname starten"
+    },
+    {
+      "key": "settings.developer.capture.start.tooltip",
+      "value": "Start of stop het opnemen van de scène voor Blender."
+    },
+    {
+      "key": "settings.developer.capture.stop",
+      "value": "Opname stoppen"
+    },
+    {
+      "key": "settings.developer.capture.openFolder",
+      "value": "Opnamemap openen"
+    },
+    {
+      "key": "settings.developer.capture.rate",
+      "value": "Opnamesnelheid"
+    },
+    {
+      "key": "settings.developer.capture.rate.tooltip",
+      "value": "Hoe vaak per seconde poses worden opgenomen. Een hogere snelheid geeft vloeiendere slow motion in Blender en grotere bestanden. ‘Elk frame’ volgt je framerate."
+    },
+    {
+      "key": "settings.developer.capture.rate.hz",
+      "value": "{0} Hz"
+    },
+    {
+      "key": "settings.developer.capture.rate.every",
+      "value": "Elk frame"
+    },
+    {
+      "key": "settings.developer.capture.lock",
+      "value": "Opnemen vergrendelen op deze server"
+    },
+    {
+      "key": "settings.developer.capture.unlock",
+      "value": "Opnemen ontgrendelen op deze server"
+    },
+    {
+      "key": "settings.developer.capture.lock.tooltip",
+      "value": "Alleen voor serverbeheerders. Zolang dit vergrendeld is, kan niemand op deze server scènes of avatars opnemen, behalve mensen met de machtiging basis.capture.record."
+    },
+    {
+      "key": "settings.developer.capture.lock.locked",
+      "value": "Opnemen is vergrendeld op deze server. Vraag een beheerder om het te ontgrendelen."
+    },
+    {
+      "key": "settings.developer.capture.lock.bypass",
+      "value": "Opnemen is vergrendeld op deze server, maar met jouw machtigingen mag je toch opnemen."
+    },
+    {
+      "key": "settings.developer.capture.lock.open",
+      "value": "Deze server staat scèneopnamen toe."
+    },
+    {
+      "key": "settings.developer.capture.lock.unsupported",
+      "value": "Deze server ondersteunt geen scèneopnamen, dus opnemen staat uit."
+    },
+    {
+      "key": "settings.developer.capture.section.what",
+      "value": "Wat wordt opgenomen"
+    },
+    {
+      "key": "settings.developer.capture.section.quality",
+      "value": "Kwaliteit"
+    },
+    {
+      "key": "settings.developer.capture.section.privacy",
+      "value": "Als iemand anders opneemt"
+    },
+    {
+      "key": "settings.developer.capture.consent.title",
+      "value": "Verzoek voor scèneopname"
+    },
+    {
+      "key": "settings.developer.capture.consent.body",
+      "value": "{0} wil deze scène opnemen om die in Blender te renderen, inclusief jou: je avatar, de bewegingen ervan en je gezichts- en oogbewegingen. Als je dit toestaat, neemt je eigen client je avatar ook op volle kwaliteit op en stuurt die de opname naar deze persoon zodra die stopt, met je microfoon erbij als ‘Mijn microfoon meesturen’ aanstaat. Als je weigert, kom je niet in de opname voor."
+    },
+    {
+      "key": "settings.developer.capture.consent.allow",
+      "value": "Toestaan"
+    },
+    {
+      "key": "settings.developer.capture.consent.decline",
+      "value": "Weigeren"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy",
+      "value": "Opnameverzoeken"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.tooltip",
+      "value": "Wat er gebeurt als een serverbeheerder vraagt om jou op te nemen. Als je weigert, kom je niet in de opname voor."
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.ask",
+      "value": "Vraag het mij"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.allow",
+      "value": "Altijd toestaan"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.decline",
+      "value": "Altijd weigeren"
+    },
+    {
+      "key": "settings.developer.capture.consent.recording",
+      "value": "Je hebt {0} toegestaan jou op te nemen. Je avatar wordt lokaal opgenomen en de opname wordt verstuurd zodra deze persoon stopt."
+    },
+    {
+      "key": "settings.developer.capture.consent.autoDeclined",
+      "value": "{0} vroeg om jou op te nemen. Het verzoek is automatisch geweigerd."
+    },
+    {
+      "key": "settings.developer.capture.consent.summary",
+      "value": "Spelers: {0} toegestaan, {1} geweigerd, {2} nog niet beantwoord. Alleen spelers die het toestaan worden opgenomen."
+    },
+    {
+      "key": "settings.developer.capture.consent.unavailable",
+      "value": "Andere spelers konden niet worden gevraagd, dus alleen jij en de wereld worden opgenomen."
+    },
+    {
+      "key": "settings.developer.capture.lock.adminsOnly",
+      "value": "Alleen serverbeheerders kunnen op deze server opnemen. Als iemand dat doet, wordt het je eerst gevraagd."
+    }
+  ]
+}

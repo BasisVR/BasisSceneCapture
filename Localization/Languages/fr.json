@@ -1,0 +1,218 @@
+{
+  "code": "fr",
+  "nativeName": "Français",
+  "entries": [
+    {
+      "key": "settings.developer.capture.title",
+      "value": "Capture de scène"
+    },
+    {
+      "key": "settings.developer.capture.includeRemotes",
+      "value": "Enregistrer les autres joueurs"
+    },
+    {
+      "key": "settings.developer.capture.includeRemotes.tooltip",
+      "value": "Enregistre l'avatar de chaque joueur tel que vous le voyez, pas seulement le vôtre."
+    },
+    {
+      "key": "settings.developer.capture.includeScene",
+      "value": "Enregistrer le monde et les accessoires"
+    },
+    {
+      "key": "settings.developer.capture.includeScene.tooltip",
+      "value": "Enregistre le monde, les accessoires apparus, les lumières et tout ce qui y bouge."
+    },
+    {
+      "key": "settings.developer.capture.exportGeometry",
+      "value": "Exporter la géométrie"
+    },
+    {
+      "key": "settings.developer.capture.exportGeometry.tooltip",
+      "value": "Enregistre les maillages, le skinning, les blendshapes, les matériaux et les textures pour que Blender puisse reconstruire la scène. Désactivez cette option pour n'enregistrer que les mouvements."
+    },
+    {
+      "key": "settings.developer.capture.microphone",
+      "value": "Enregistrer mon microphone"
+    },
+    {
+      "key": "settings.developer.capture.microphone.tooltip",
+      "value": "Enregistre votre microphone dans un fichier WAV synchronisé avec la capture."
+    },
+    {
+      "key": "settings.developer.capture.peerMicrophone",
+      "value": "Envoyer mon microphone"
+    },
+    {
+      "key": "settings.developer.capture.peerMicrophone.tooltip",
+      "value": "Quand un administrateur du serveur récupère une capture, ou que vous autorisez quelqu'un à vous enregistrer, joint votre microphone aux mouvements de votre avatar."
+    },
+    {
+      "key": "settings.developer.capture.maxMinutes",
+      "value": "Durée maximale (minutes)"
+    },
+    {
+      "key": "settings.developer.capture.maxMinutes.tooltip",
+      "value": "Arrête automatiquement l'enregistrement après ce nombre de minutes. 0 signifie aucune limite."
+    },
+    {
+      "key": "settings.developer.capture.status.title",
+      "value": "État"
+    },
+    {
+      "key": "settings.developer.capture.status.idle",
+      "value": "Pas d'enregistrement en cours."
+    },
+    {
+      "key": "settings.developer.capture.status.recording",
+      "value": "Enregistrement en cours."
+    },
+    {
+      "key": "settings.developer.capture.status.peer",
+      "value": "Enregistrement de votre avatar pour un administrateur du serveur."
+    },
+    {
+      "key": "settings.developer.capture.status.exporting",
+      "value": "Enregistrement de la géométrie et des textures : {0} %"
+    },
+    {
+      "key": "settings.developer.capture.status.done",
+      "value": "Terminé. Importez la prise dans Blender avec File > Import > Basis Capture."
+    },
+    {
+      "key": "settings.developer.capture.status.failed",
+      "value": "Échec de la capture : {0}"
+    },
+    {
+      "key": "settings.developer.capture.status.stats",
+      "value": "{0}, {1} images, {2} acteurs, {3} Mo de mouvement, {4} maillages, {5} textures"
+    },
+    {
+      "key": "settings.developer.capture.start",
+      "value": "Démarrer la capture"
+    },
+    {
+      "key": "settings.developer.capture.start.tooltip",
+      "value": "Démarre ou arrête l'enregistrement de la scène pour Blender."
+    },
+    {
+      "key": "settings.developer.capture.stop",
+      "value": "Arrêter la capture"
+    },
+    {
+      "key": "settings.developer.capture.openFolder",
+      "value": "Ouvrir le dossier des captures"
+    },
+    {
+      "key": "settings.developer.capture.rate",
+      "value": "Fréquence de capture"
+    },
+    {
+      "key": "settings.developer.capture.rate.tooltip",
+      "value": "Nombre de fois par seconde où les poses sont enregistrées. Une fréquence plus élevée donne des ralentis plus fluides dans Blender, mais des fichiers plus volumineux. Chaque image suit votre fréquence d'images."
+    },
+    {
+      "key": "settings.developer.capture.rate.hz",
+      "value": "{0} Hz"
+    },
+    {
+      "key": "settings.developer.capture.rate.every",
+      "value": "Chaque image"
+    },
+    {
+      "key": "settings.developer.capture.lock",
+      "value": "Verrouiller la capture sur ce serveur"
+    },
+    {
+      "key": "settings.developer.capture.unlock",
+      "value": "Déverrouiller la capture sur ce serveur"
+    },
+    {
+      "key": "settings.developer.capture.lock.tooltip",
+      "value": "Réservé aux administrateurs du serveur. Tant que la capture est verrouillée, personne sur ce serveur ne peut enregistrer de scènes ni d'avatars, sauf les personnes ayant la permission basis.capture.record."
+    },
+    {
+      "key": "settings.developer.capture.lock.locked",
+      "value": "La capture est verrouillée sur ce serveur. Demandez à un administrateur de la déverrouiller."
+    },
+    {
+      "key": "settings.developer.capture.lock.bypass",
+      "value": "La capture est verrouillée sur ce serveur, mais vos permissions vous autorisent à enregistrer."
+    },
+    {
+      "key": "settings.developer.capture.lock.open",
+      "value": "Ce serveur autorise la capture de scène."
+    },
+    {
+      "key": "settings.developer.capture.lock.unsupported",
+      "value": "Ce serveur ne prend pas en charge la capture de scène : l'enregistrement est désactivé."
+    },
+    {
+      "key": "settings.developer.capture.section.what",
+      "value": "Éléments à enregistrer"
+    },
+    {
+      "key": "settings.developer.capture.section.quality",
+      "value": "Qualité"
+    },
+    {
+      "key": "settings.developer.capture.section.privacy",
+      "value": "Quand quelqu'un d'autre enregistre"
+    },
+    {
+      "key": "settings.developer.capture.consent.title",
+      "value": "Demande d'enregistrement de la scène"
+    },
+    {
+      "key": "settings.developer.capture.consent.body",
+      "value": "{0} veut enregistrer cette scène pour en faire un rendu dans Blender, vous compris : votre avatar, ses mouvements, ses expressions et les mouvements de ses yeux. Si vous acceptez, votre propre client enregistre aussi votre avatar en pleine qualité et le lui envoie à la fin de l'enregistrement, avec votre microphone si Envoyer mon microphone est activé. Si vous refusez, vous n'apparaîtrez pas dans son enregistrement."
+    },
+    {
+      "key": "settings.developer.capture.consent.allow",
+      "value": "Autoriser"
+    },
+    {
+      "key": "settings.developer.capture.consent.decline",
+      "value": "Refuser"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy",
+      "value": "Demandes d'enregistrement"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.tooltip",
+      "value": "Ce qui se passe quand un administrateur du serveur demande à vous enregistrer. Si vous refusez, vous n'apparaîtrez pas dans son enregistrement."
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.ask",
+      "value": "Me demander"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.allow",
+      "value": "Toujours autoriser"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.decline",
+      "value": "Toujours refuser"
+    },
+    {
+      "key": "settings.developer.capture.consent.recording",
+      "value": "Vous avez autorisé {0} à vous enregistrer. Votre avatar est enregistré localement et lui sera envoyé à la fin de l'enregistrement."
+    },
+    {
+      "key": "settings.developer.capture.consent.autoDeclined",
+      "value": "{0} a demandé à vous enregistrer et la demande a été refusée automatiquement."
+    },
+    {
+      "key": "settings.developer.capture.consent.summary",
+      "value": "Joueurs : {0} ont accepté, {1} ont refusé, {2} n'ont pas encore répondu. Seuls les joueurs qui acceptent sont enregistrés."
+    },
+    {
+      "key": "settings.developer.capture.consent.unavailable",
+      "value": "Impossible de demander leur accord aux autres joueurs : seuls vous et le monde êtes enregistrés."
+    },
+    {
+      "key": "settings.developer.capture.lock.adminsOnly",
+      "value": "Seuls les administrateurs du serveur peuvent enregistrer sur ce serveur. Si l'un d'eux le fait, votre accord vous sera demandé d'abord."
+    }
+  ]
+}

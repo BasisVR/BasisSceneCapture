@@ -5,7 +5,7 @@ import bpy
 from bpy.props import BoolProperty, CollectionProperty, EnumProperty, FloatProperty, IntProperty, StringProperty
 from bpy_extras.io_utils import ImportHelper
 
-from . import build, ui
+from . import build, reader, ui
 
 
 class BasisImportPlayer(bpy.types.PropertyGroup):
@@ -65,7 +65,7 @@ class IMPORT_OT_basis_capture(bpy.types.Operator, ImportHelper):
             return True
         try:
             with open(os.path.join(folder, "capture.json"), "r", encoding="utf-8") as f:
-                m = json.load(f)
+                m = reader.fill_player_uuids(json.load(f))
         except Exception as e:
             self.take_summary = f"Could not read capture.json: {e}"
             return True
@@ -75,7 +75,7 @@ class IMPORT_OT_basis_capture(bpy.types.Operator, ImportHelper):
             for name in os.listdir(peer_root):
                 try:
                     with open(os.path.join(peer_root, name, "capture.json"), "r", encoding="utf-8") as f:
-                        pm = json.load(f)
+                        pm = reader.fill_player_uuids(json.load(f))
                     peers.update(a.get("uuid") for a in pm.get("actors", []) if a.get("isLocal"))
                 except Exception:
                     pass
@@ -161,9 +161,11 @@ class IMPORT_OT_basis_capture(bpy.types.Operator, ImportHelper):
             return {"CANCELLED"}
         include = {p.uuid for p in self.players if p.include} if len(self.players) else None
         time_range = (self.start_time, self.end_time) if self.use_range and self.end_time > self.start_time else None
-        _, notes = build.import_capture(context, folder, import_actors=self.import_actors, players=include, import_scene=self.import_world_meshes or self.import_lights or self.build_world, import_world_meshes=self.import_world_meshes, import_lights=self.import_lights, build_world=self.build_world, import_cameras=self.import_cameras, import_audio=self.import_audio, splice_peers=self.splice_peers, resample=self.resample, frame_step=self.frame_step, avatar_shading=self.avatar_shading, use_lightmaps=self.use_lightmaps, spatial_audio=self.spatial_audio, light_scale=self.light_scale, time_range=time_range)
+        imp, notes = build.import_capture(context, folder, import_actors=self.import_actors, players=include, import_scene=self.import_world_meshes or self.import_lights or self.build_world, import_world_meshes=self.import_world_meshes, import_lights=self.import_lights, build_world=self.build_world, import_cameras=self.import_cameras, import_audio=self.import_audio, splice_peers=self.splice_peers, resample=self.resample, frame_step=self.frame_step, avatar_shading=self.avatar_shading, use_lightmaps=self.use_lightmaps, spatial_audio=self.spatial_audio, light_scale=self.light_scale, time_range=time_range)
         for n in notes:
             self.report({"INFO"}, n)
+        for w in imp.warnings:
+            self.report({"WARNING"}, w)
         return {"FINISHED"}
 
 

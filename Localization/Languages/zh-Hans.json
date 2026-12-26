@@ -1,0 +1,218 @@
+{
+  "code": "zh-Hans",
+  "nativeName": "简体中文",
+  "entries": [
+    {
+      "key": "settings.developer.capture.title",
+      "value": "场景捕捉"
+    },
+    {
+      "key": "settings.developer.capture.includeRemotes",
+      "value": "录制其他玩家"
+    },
+    {
+      "key": "settings.developer.capture.includeRemotes.tooltip",
+      "value": "按你看到的样子录制每位玩家的虚拟形象，而不仅是你自己的。"
+    },
+    {
+      "key": "settings.developer.capture.includeScene",
+      "value": "录制世界和道具"
+    },
+    {
+      "key": "settings.developer.capture.includeScene.tooltip",
+      "value": "录制世界、已生成的道具、灯光以及其中所有会动的物体。"
+    },
+    {
+      "key": "settings.developer.capture.exportGeometry",
+      "value": "导出几何体"
+    },
+    {
+      "key": "settings.developer.capture.exportGeometry.tooltip",
+      "value": "保存网格、蒙皮、混合形状、材质和纹理，以便在 Blender 中重建场景。关闭后只录制动作。"
+    },
+    {
+      "key": "settings.developer.capture.microphone",
+      "value": "录制我的麦克风"
+    },
+    {
+      "key": "settings.developer.capture.microphone.tooltip",
+      "value": "将你的麦克风声音保存为与捕捉内容同步的 WAV 文件。"
+    },
+    {
+      "key": "settings.developer.capture.peerMicrophone",
+      "value": "发送我的麦克风声音"
+    },
+    {
+      "key": "settings.developer.capture.peerMicrophone.tooltip",
+      "value": "当服务器管理员收集捕捉内容，或你允许他人录制你时，将麦克风声音与虚拟形象动作一并发送。"
+    },
+    {
+      "key": "settings.developer.capture.maxMinutes",
+      "value": "最长时长（分钟）"
+    },
+    {
+      "key": "settings.developer.capture.maxMinutes.tooltip",
+      "value": "达到此分钟数后自动停止录制。0 表示不限时长。"
+    },
+    {
+      "key": "settings.developer.capture.status.title",
+      "value": "状态"
+    },
+    {
+      "key": "settings.developer.capture.status.idle",
+      "value": "未在录制。"
+    },
+    {
+      "key": "settings.developer.capture.status.recording",
+      "value": "正在录制。"
+    },
+    {
+      "key": "settings.developer.capture.status.peer",
+      "value": "正在为服务器管理员录制你的虚拟形象。"
+    },
+    {
+      "key": "settings.developer.capture.status.exporting",
+      "value": "正在保存几何体和纹理：{0}%"
+    },
+    {
+      "key": "settings.developer.capture.status.done",
+      "value": "已完成。请在 Blender 中通过“文件 > 导入 > Basis Capture”导入录制内容。"
+    },
+    {
+      "key": "settings.developer.capture.status.failed",
+      "value": "捕捉失败：{0}"
+    },
+    {
+      "key": "settings.developer.capture.status.stats",
+      "value": "{0}，{1} 帧，{2} 个角色，{3} MB 动作数据，{4} 个网格，{5} 张纹理"
+    },
+    {
+      "key": "settings.developer.capture.start",
+      "value": "开始捕捉"
+    },
+    {
+      "key": "settings.developer.capture.start.tooltip",
+      "value": "开始或停止为 Blender 录制场景。"
+    },
+    {
+      "key": "settings.developer.capture.stop",
+      "value": "停止捕捉"
+    },
+    {
+      "key": "settings.developer.capture.openFolder",
+      "value": "打开捕捉文件夹"
+    },
+    {
+      "key": "settings.developer.capture.rate",
+      "value": "捕捉频率"
+    },
+    {
+      "key": "settings.developer.capture.rate.tooltip",
+      "value": "每秒录制姿态的次数。频率越高，在 Blender 中慢放越流畅，文件也越大。“每一帧”会跟随你的帧率。"
+    },
+    {
+      "key": "settings.developer.capture.rate.hz",
+      "value": "{0} Hz"
+    },
+    {
+      "key": "settings.developer.capture.rate.every",
+      "value": "每一帧"
+    },
+    {
+      "key": "settings.developer.capture.lock",
+      "value": "在此服务器上锁定捕捉"
+    },
+    {
+      "key": "settings.developer.capture.unlock",
+      "value": "在此服务器上解锁捕捉"
+    },
+    {
+      "key": "settings.developer.capture.lock.tooltip",
+      "value": "仅限服务器管理员。锁定期间，除拥有 basis.capture.record 权限的人外，此服务器上任何人都无法录制场景或虚拟形象。"
+    },
+    {
+      "key": "settings.developer.capture.lock.locked",
+      "value": "此服务器已锁定捕捉。请联系管理员解锁。"
+    },
+    {
+      "key": "settings.developer.capture.lock.bypass",
+      "value": "此服务器已锁定捕捉，但你的权限允许你录制。"
+    },
+    {
+      "key": "settings.developer.capture.lock.open",
+      "value": "此服务器允许场景捕捉。"
+    },
+    {
+      "key": "settings.developer.capture.lock.unsupported",
+      "value": "此服务器不支持场景捕捉，因此录制已关闭。"
+    },
+    {
+      "key": "settings.developer.capture.section.what",
+      "value": "录制内容"
+    },
+    {
+      "key": "settings.developer.capture.section.quality",
+      "value": "质量"
+    },
+    {
+      "key": "settings.developer.capture.section.privacy",
+      "value": "当他人录制时"
+    },
+    {
+      "key": "settings.developer.capture.consent.title",
+      "value": "场景录制请求"
+    },
+    {
+      "key": "settings.developer.capture.consent.body",
+      "value": "{0} 想要录制此场景，用于在 Blender 中渲染，其中也包括你：你的虚拟形象及其动作、面部和眼部活动。如果你允许，你的客户端也会以完整质量录制你的虚拟形象，并在对方停止录制时发送给对方；若已开启“发送我的麦克风声音”，还会包含你的麦克风声音。如果你拒绝，对方的录制中将不包含你。"
+    },
+    {
+      "key": "settings.developer.capture.consent.allow",
+      "value": "允许"
+    },
+    {
+      "key": "settings.developer.capture.consent.decline",
+      "value": "拒绝"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy",
+      "value": "录制请求"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.tooltip",
+      "value": "当服务器管理员请求录制你时如何处理。如果你拒绝，对方的录制中将不包含你。"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.ask",
+      "value": "询问我"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.allow",
+      "value": "始终允许"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.decline",
+      "value": "始终拒绝"
+    },
+    {
+      "key": "settings.developer.capture.consent.recording",
+      "value": "你已允许 {0} 录制你。你的虚拟形象正在本地录制，对方停止录制时会发送给对方。"
+    },
+    {
+      "key": "settings.developer.capture.consent.autoDeclined",
+      "value": "{0} 请求录制你，该请求已被自动拒绝。"
+    },
+    {
+      "key": "settings.developer.capture.consent.summary",
+      "value": "玩家：{0} 人允许，{1} 人拒绝，{2} 人尚未回应。只会录制已允许的玩家。"
+    },
+    {
+      "key": "settings.developer.capture.consent.unavailable",
+      "value": "无法询问其他玩家，因此只会录制你和世界。"
+    },
+    {
+      "key": "settings.developer.capture.lock.adminsOnly",
+      "value": "此服务器上只有管理员可以录制。如果有管理员要录制，会先征求你的同意。"
+    }
+  ]
+}

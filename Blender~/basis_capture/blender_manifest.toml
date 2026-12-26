@@ -1,7 +1,7 @@
 schema_version = "1.0.0"
 
 id = "basis_capture"
-version = "0.2.0"
+version = "0.2.1"
 name = "Basis Capture Importer"
 tagline = "Import Basis scene captures with avatars, world and cameras"
 maintainer = "BasisVR"

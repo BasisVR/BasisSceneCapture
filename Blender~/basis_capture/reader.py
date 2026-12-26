@@ -39,11 +39,18 @@ class ActorTrack:
         self.renderers = np.asarray(self.renderers, bool).reshape(n, self.renderer_count) if n else np.zeros((0, self.renderer_count), bool)
 
 
+def fill_player_uuids(manifest):
+    for a in manifest.get("actors", []):
+        if a.get("kind") == "player" and not a.get("uuid"):
+            a["uuid"] = (manifest.get("recorder", {}).get("uuid") or "local") if a.get("isLocal") else f"net{a.get('netId', a.get('id'))}"
+    return manifest
+
+
 class Capture:
     def __init__(self, folder, frame_step=1, frame_limit=None):
         self.folder = folder
         with open(os.path.join(folder, "capture.json"), "r", encoding="utf-8") as f:
-            self.manifest = json.load(f)
+            self.manifest = fill_player_uuids(json.load(f))
         mat_path = os.path.join(folder, "materials.json")
         self.materials = []
         if os.path.exists(mat_path):

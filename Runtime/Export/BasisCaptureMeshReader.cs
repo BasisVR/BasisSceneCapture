@@ -29,6 +29,16 @@ namespace Basis.Capture
         {
             data.name = mesh.name;
             data.vertexCount = mesh.vertexCount;
+            if (mesh.vertexCount == 0)
+            {
+                data.positions = Array.Empty<Vector3>();
+                for (int s = 0; s < mesh.subMeshCount; s++)
+                {
+                    data.submeshes.Add((mesh.GetTopology(s), Array.Empty<int>()));
+                }
+                Done = true;
+                return;
+            }
             if (mesh.isReadable) { ReadCpu(); Done = true; return; }
             try { BeginGpu(); }
             catch (Exception e) { data.warning = "gpu readback failed: " + e.Message; Done = true; }
@@ -49,7 +59,11 @@ namespace Basis.Capture
                 data.uvs[u] = uv.ToArray();
                 data.uvDims[u] = mesh.GetVertexAttributeDimension(a);
             }
-            for (int s = 0; s < mesh.subMeshCount; s++) data.submeshes.Add((mesh.GetTopology(s), mesh.GetIndices(s, true)));
+            int lod = mesh.lodCount > 1 ? 0 : -1;
+            for (int s = 0; s < mesh.subMeshCount; s++)
+            {
+                data.submeshes.Add((mesh.GetTopology(s), mesh.GetIndices(s, lod, true)));
+            }
             data.bindposes = mesh.bindposes;
             NativeArray<byte> perVertex = mesh.GetBonesPerVertex();
             if (perVertex.Length == n)
@@ -89,8 +103,6 @@ namespace Basis.Capture
         }
         private void BeginGpu()
         {
-            if ((mesh.vertexBufferTarget & GraphicsBuffer.Target.Raw) == 0) mesh.vertexBufferTarget |= GraphicsBuffer.Target.Raw;
-            if ((mesh.indexBufferTarget & GraphicsBuffer.Target.Raw) == 0) mesh.indexBufferTarget |= GraphicsBuffer.Target.Raw;
             attributes = mesh.GetVertexAttributes();
             offsets = new int[attributes.Length];
             for (int a = 0; a < attributes.Length; a++) offsets[a] = mesh.GetVertexAttributeOffset(attributes[a].attribute);
@@ -99,7 +111,18 @@ namespace Basis.Capture
             strides = new int[streamCount];
             indexFormat = mesh.indexFormat;
             subs = new SubMeshDescriptor[mesh.subMeshCount];
-            for (int s = 0; s < subs.Length; s++) subs[s] = mesh.GetSubMesh(s);
+            bool hasIndices = false;
+            for (int s = 0; s < subs.Length; s++)
+            {
+                subs[s] = mesh.GetSubMesh(s);
+                if (mesh.lodCount > 1)
+                {
+                    MeshLodRange lod = mesh.GetLod(s, 0);
+                    subs[s].indexStart += (int)lod.indexStart;
+                    subs[s].indexCount = (int)lod.indexCount;
+                }
+                hasIndices |= subs[s].indexCount > 0;
+            }
             try { data.bindposes = mesh.bindposes; } catch { data.bindposes = Array.Empty<Matrix4x4>(); }
             for (int s = 0; s < streamCount; s++)
             {
@@ -107,7 +130,14 @@ namespace Basis.Capture
                 int slot = s;
                 Request(mesh.GetVertexBuffer(slot), bytes => streams[slot] = bytes);
             }
-            Request(mesh.GetIndexBuffer(), bytes => indexBytes = bytes);
+            if (hasIndices)
+            {
+                Request(mesh.GetIndexBuffer(), bytes => indexBytes = bytes);
+            }
+            else
+            {
+                indexBytes = Array.Empty<byte>();
+            }
             bool hasSkinAttributes = false;
             foreach (VertexAttributeDescriptor a in attributes) if (a.attribute == VertexAttribute.BlendIndices) hasSkinAttributes = true;
             if (!hasSkinAttributes && mesh.skinWeightBufferLayout != SkinWeights.None && SystemInfo.supportsComputeShaders) Request(mesh.GetBoneWeightBuffer(SkinWeights.FourBones), bytes => skinBytes = bytes);

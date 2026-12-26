@@ -336,7 +336,10 @@ class Builder:
                 self.link(color, bsdf.inputs["Base Color"])
         if emission is not None:
             target = bsdf.inputs.get("Emission Color") or bsdf.inputs.get("Emission")
-            self.link(emission, target)
+            if isinstance(emission, list):
+                target.default_value = emission
+            else:
+                self.link(emission, target)
             if "Emission Strength" in bsdf.inputs:
                 bsdf.inputs["Emission Strength"].default_value = 1.0
         return bsdf.outputs[0], alpha

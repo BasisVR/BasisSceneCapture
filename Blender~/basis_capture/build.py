@@ -47,6 +47,7 @@ class Importer:
         self.materials = {}
         self.meshes = {}
         self.report = []
+        self.warnings = []
         name = os.path.basename(os.path.normpath(folder))
         self.collection = bpy.data.collections.new("Basis Capture " + name)
         self.scene.collection.children.link(self.collection)
@@ -78,7 +79,7 @@ class Importer:
                     try:
                         self.build_actor(track)
                     except Exception as e:
-                        self.report.append(f"actor {track.info.get('displayName') or track.info.get('name')}: {e}")
+                        self.warnings.append(f"actor {track.info.get('displayName') or track.info.get('name')}: {e}")
         if self.options.import_scene:
             self.build_scene_objects()
             if self.options.build_world:
@@ -88,6 +89,7 @@ class Importer:
             self.build_cameras()
         if self.options.import_audio:
             self.build_audio()
+        self.check_geometry()
         m = self.cap.manifest
         world = next((c.get("url") for c in m.get("content", []) if c.get("mode") == "Scene"), None)
         rec = m.get("recorder", {})
@@ -97,6 +99,16 @@ class Importer:
             self.scene.frame_start = max(1, int(math.floor(self.frame_of(lo))))
             self.scene.frame_end = max(self.scene.frame_start, int(math.ceil(self.frame_of(min(hi, float(self.cap.times[-1]))))))
         return self.report
+
+    def check_geometry(self):
+        m = self.cap.manifest
+        if not m.get("options", {}).get("geometry", True):
+            self.warnings.append("this take was recorded with Export Geometry off, so it has no avatar or world meshes")
+            return
+        missing = [x for x in m.get("meshes", []) if not x.get("file")]
+        if missing:
+            reason = next((x["warning"] for x in missing if x.get("warning")), None) or "the export did not finish before Basis closed"
+            self.warnings.append(f"{len(missing)} of {len(m['meshes'])} meshes have no geometry in this take: {reason}")
 
     def link(self, obj):
         self.collection.objects.link(obj)
@@ -477,7 +489,12 @@ class Importer:
             return None
         key = (mid, lightmap, avatar)
         if key not in self.materials:
-            self.materials[key] = self.shader.build(mid, self.cap.materials[mid], lightmap, avatar)
+            try:
+                self.materials[key] = self.shader.build(mid, self.cap.materials[mid], lightmap, avatar)
+            except Exception as e:
+                name = self.cap.materials[mid].get("name") or f"Material {mid}"
+                self.warnings.append(f"material {name}: {e}")
+                self.materials[key] = bpy.data.materials.new(name)
         return self.materials[key]
 
     def scene_mesh(self, mesh_id, mats, name, lightmap_uv=None):

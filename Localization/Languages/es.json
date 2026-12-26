@@ -1,0 +1,218 @@
+{
+  "code": "es",
+  "nativeName": "Español",
+  "entries": [
+    {
+      "key": "settings.developer.capture.title",
+      "value": "Captura de escena"
+    },
+    {
+      "key": "settings.developer.capture.includeRemotes",
+      "value": "Grabar a otros jugadores"
+    },
+    {
+      "key": "settings.developer.capture.includeRemotes.tooltip",
+      "value": "Graba el avatar de cada jugador tal como lo ves, no solo el tuyo."
+    },
+    {
+      "key": "settings.developer.capture.includeScene",
+      "value": "Grabar mundo y props"
+    },
+    {
+      "key": "settings.developer.capture.includeScene.tooltip",
+      "value": "Graba el mundo, los props generados, las luces y todo lo que se mueva en ellos."
+    },
+    {
+      "key": "settings.developer.capture.exportGeometry",
+      "value": "Exportar geometría"
+    },
+    {
+      "key": "settings.developer.capture.exportGeometry.tooltip",
+      "value": "Guarda mallas, skinning, blend shapes, materiales y texturas para que Blender pueda reconstruir la escena. Desactívalo para grabar solo el movimiento."
+    },
+    {
+      "key": "settings.developer.capture.microphone",
+      "value": "Grabar mi micrófono"
+    },
+    {
+      "key": "settings.developer.capture.microphone.tooltip",
+      "value": "Guarda tu micrófono en un archivo WAV sincronizado con la captura."
+    },
+    {
+      "key": "settings.developer.capture.peerMicrophone",
+      "value": "Enviar mi micrófono"
+    },
+    {
+      "key": "settings.developer.capture.peerMicrophone.tooltip",
+      "value": "Cuando un administrador del servidor recopile una captura, o cuando permitas que alguien te grabe, incluye tu micrófono junto con el movimiento de tu avatar."
+    },
+    {
+      "key": "settings.developer.capture.maxMinutes",
+      "value": "Duración máxima (minutos)"
+    },
+    {
+      "key": "settings.developer.capture.maxMinutes.tooltip",
+      "value": "Detiene la grabación automáticamente tras estos minutos. 0 significa sin límite."
+    },
+    {
+      "key": "settings.developer.capture.status.title",
+      "value": "Estado"
+    },
+    {
+      "key": "settings.developer.capture.status.idle",
+      "value": "Sin grabar."
+    },
+    {
+      "key": "settings.developer.capture.status.recording",
+      "value": "Grabando."
+    },
+    {
+      "key": "settings.developer.capture.status.peer",
+      "value": "Grabando tu avatar para un administrador del servidor."
+    },
+    {
+      "key": "settings.developer.capture.status.exporting",
+      "value": "Guardando geometría y texturas: {0}%"
+    },
+    {
+      "key": "settings.developer.capture.status.done",
+      "value": "Terminado. Importa la toma en Blender con Archivo > Importar > Basis Capture."
+    },
+    {
+      "key": "settings.developer.capture.status.failed",
+      "value": "Error en la captura: {0}"
+    },
+    {
+      "key": "settings.developer.capture.status.stats",
+      "value": "{0}, {1} fotogramas, {2} actores, {3} MB de movimiento, {4} mallas, {5} texturas"
+    },
+    {
+      "key": "settings.developer.capture.start",
+      "value": "Iniciar captura"
+    },
+    {
+      "key": "settings.developer.capture.start.tooltip",
+      "value": "Inicia o detiene la grabación de la escena para Blender."
+    },
+    {
+      "key": "settings.developer.capture.stop",
+      "value": "Detener captura"
+    },
+    {
+      "key": "settings.developer.capture.openFolder",
+      "value": "Abrir carpeta de capturas"
+    },
+    {
+      "key": "settings.developer.capture.rate",
+      "value": "Frecuencia de captura"
+    },
+    {
+      "key": "settings.developer.capture.rate.tooltip",
+      "value": "Cuántas veces por segundo se graban las poses. Una frecuencia más alta da una cámara lenta más fluida en Blender y archivos más grandes. «Cada fotograma» sigue tu tasa de fotogramas."
+    },
+    {
+      "key": "settings.developer.capture.rate.hz",
+      "value": "{0} Hz"
+    },
+    {
+      "key": "settings.developer.capture.rate.every",
+      "value": "Cada fotograma"
+    },
+    {
+      "key": "settings.developer.capture.lock",
+      "value": "Bloquear la captura en este servidor"
+    },
+    {
+      "key": "settings.developer.capture.unlock",
+      "value": "Desbloquear la captura en este servidor"
+    },
+    {
+      "key": "settings.developer.capture.lock.tooltip",
+      "value": "Solo para administradores del servidor. Mientras esté bloqueada, nadie en este servidor puede grabar escenas ni avatares, salvo quienes tengan el permiso basis.capture.record."
+    },
+    {
+      "key": "settings.developer.capture.lock.locked",
+      "value": "La captura está bloqueada en este servidor. Pide a un administrador que la desbloquee."
+    },
+    {
+      "key": "settings.developer.capture.lock.bypass",
+      "value": "La captura está bloqueada en este servidor, pero tus permisos te dejan grabar."
+    },
+    {
+      "key": "settings.developer.capture.lock.open",
+      "value": "Este servidor permite la captura de escenas."
+    },
+    {
+      "key": "settings.developer.capture.lock.unsupported",
+      "value": "Este servidor no admite la captura de escenas, así que la grabación está desactivada."
+    },
+    {
+      "key": "settings.developer.capture.section.what",
+      "value": "Qué grabar"
+    },
+    {
+      "key": "settings.developer.capture.section.quality",
+      "value": "Calidad"
+    },
+    {
+      "key": "settings.developer.capture.section.privacy",
+      "value": "Cuando graba otra persona"
+    },
+    {
+      "key": "settings.developer.capture.consent.title",
+      "value": "Solicitud de grabación de escena"
+    },
+    {
+      "key": "settings.developer.capture.consent.body",
+      "value": "{0} quiere grabar esta escena para renderizarla en Blender, y eso te incluye a ti: tu avatar, su movimiento, su cara y el movimiento de los ojos. Si lo permites, tu propio cliente también graba tu avatar a máxima calidad y se lo envía cuando termine, junto con tu micrófono si «Enviar mi micrófono» está activado. Si lo rechazas, quedas fuera de su grabación."
+    },
+    {
+      "key": "settings.developer.capture.consent.allow",
+      "value": "Permitir"
+    },
+    {
+      "key": "settings.developer.capture.consent.decline",
+      "value": "Rechazar"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy",
+      "value": "Solicitudes de grabación"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.tooltip",
+      "value": "Qué ocurre cuando un administrador del servidor pide grabarte. Si lo rechazas, quedas fuera de su grabación."
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.ask",
+      "value": "Preguntarme"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.allow",
+      "value": "Permitir siempre"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.decline",
+      "value": "Rechazar siempre"
+    },
+    {
+      "key": "settings.developer.capture.consent.recording",
+      "value": "Has permitido que {0} te grabe. Tu avatar se está grabando en local y se le enviará cuando termine."
+    },
+    {
+      "key": "settings.developer.capture.consent.autoDeclined",
+      "value": "{0} ha pedido grabarte y la solicitud se ha rechazado automáticamente."
+    },
+    {
+      "key": "settings.developer.capture.consent.summary",
+      "value": "Jugadores: {0} han aceptado, {1} han rechazado, {2} sin responder. Solo se graba a quienes aceptan."
+    },
+    {
+      "key": "settings.developer.capture.consent.unavailable",
+      "value": "No se ha podido preguntar a los demás jugadores, así que la grabación solo te incluye a ti y al mundo."
+    },
+    {
+      "key": "settings.developer.capture.lock.adminsOnly",
+      "value": "Solo los administradores pueden grabar en este servidor. Si alguno lo hace, se te preguntará antes."
+    }
+  ]
+}

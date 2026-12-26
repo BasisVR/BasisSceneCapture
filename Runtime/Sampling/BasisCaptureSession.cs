@@ -127,10 +127,14 @@ namespace Basis.Capture
             WriteManifest();
             Changed?.Invoke(this);
         }
-        private void FinishNow()
+        private void FinishNow(SessionState final = SessionState.Done)
         {
+            State = final;
             WriteManifest();
-            State = SessionState.Done;
+            if (assets != null && assets.FailedMeshCount > 0)
+            {
+                BasisDebug.LogWarning($"Capture finished without the geometry of {assets.FailedMeshCount} of {assets.MeshCount} meshes. First: {assets.FirstMeshFailure}");
+            }
             Cleanup();
         }
         [BeforeRenderOrder(int.MaxValue)]
@@ -161,8 +165,7 @@ namespace Basis.Capture
                 BasisDebug.LogError($"Capture failed: {e}");
                 s.Error = e.Message;
                 if (s.State == SessionState.Recording) s.Stop();
-                s.FinishNow();
-                s.State = SessionState.Failed;
+                s.FinishNow(SessionState.Failed);
                 Changed?.Invoke(s);
             }
         }
@@ -219,7 +222,7 @@ namespace Basis.Capture
         {
             seen.Clear();
             BasisLocalPlayer local = BasisLocalPlayer.Instance;
-            if (local != null && local.BasisAvatar != null) Track("local", local.BasisAvatar, true, local.UUID, local.DisplayName, LocalNetId(), local.AvatarMetaData, BasisLocalAvatarDriver.JiggleRigs);
+            if (local != null && local.BasisAvatar != null) Track("local", local.BasisAvatar, true, LocalUuid(), local.DisplayName, LocalNetId(), local.AvatarMetaData, BasisLocalAvatarDriver.JiggleRigs);
             if (options.remotes)
             {
                 foreach (KeyValuePair<ushort, BasisRemotePlayer> pair in BasisNetworkPlayers.RemotePlayers)

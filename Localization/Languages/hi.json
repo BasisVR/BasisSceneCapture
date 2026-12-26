@@ -1,0 +1,218 @@
+{
+  "code": "hi",
+  "nativeName": "हिन्दी",
+  "entries": [
+    {
+      "key": "settings.developer.capture.title",
+      "value": "सीन कैप्चर"
+    },
+    {
+      "key": "settings.developer.capture.includeRemotes",
+      "value": "दूसरे खिलाड़ियों को रिकॉर्ड करें"
+    },
+    {
+      "key": "settings.developer.capture.includeRemotes.tooltip",
+      "value": "सिर्फ़ अपना नहीं, हर खिलाड़ी का अवतार वैसा ही रिकॉर्ड करें जैसा वह आपको दिखता है।"
+    },
+    {
+      "key": "settings.developer.capture.includeScene",
+      "value": "वर्ल्ड और प्रॉप्स रिकॉर्ड करें"
+    },
+    {
+      "key": "settings.developer.capture.includeScene.tooltip",
+      "value": "वर्ल्ड, स्पॉन किए गए प्रॉप्स, लाइटें और उनमें हिलने वाली हर चीज़ रिकॉर्ड करें।"
+    },
+    {
+      "key": "settings.developer.capture.exportGeometry",
+      "value": "ज्यामिति एक्सपोर्ट करें"
+    },
+    {
+      "key": "settings.developer.capture.exportGeometry.tooltip",
+      "value": "मेश, स्किनिंग, ब्लेंडशेप, मटीरियल और टेक्सचर सहेजें ताकि Blender सीन को फिर से बना सके। केवल मोशन रिकॉर्ड करने के लिए इसे बंद करें।"
+    },
+    {
+      "key": "settings.developer.capture.microphone",
+      "value": "मेरा माइक्रोफ़ोन रिकॉर्ड करें"
+    },
+    {
+      "key": "settings.developer.capture.microphone.tooltip",
+      "value": "आपके माइक्रोफ़ोन की आवाज़ को कैप्चर के साथ मिलाकर एक WAV फ़ाइल में सहेजें।"
+    },
+    {
+      "key": "settings.developer.capture.peerMicrophone",
+      "value": "मेरा माइक्रोफ़ोन भेजें"
+    },
+    {
+      "key": "settings.developer.capture.peerMicrophone.tooltip",
+      "value": "जब कोई सर्वर एडमिन कैप्चर इकट्ठा करे, या आप किसी को खुद को रिकॉर्ड करने की अनुमति दें, तो अवतार के मोशन के साथ आपके माइक्रोफ़ोन की आवाज़ भी शामिल करें।"
+    },
+    {
+      "key": "settings.developer.capture.maxMinutes",
+      "value": "अधिकतम अवधि (मिनट)"
+    },
+    {
+      "key": "settings.developer.capture.maxMinutes.tooltip",
+      "value": "इतने मिनट बाद रिकॉर्डिंग अपने आप रोक दें। 0 का मतलब कोई सीमा नहीं।"
+    },
+    {
+      "key": "settings.developer.capture.status.title",
+      "value": "स्थिति"
+    },
+    {
+      "key": "settings.developer.capture.status.idle",
+      "value": "रिकॉर्डिंग नहीं हो रही।"
+    },
+    {
+      "key": "settings.developer.capture.status.recording",
+      "value": "रिकॉर्डिंग हो रही है।"
+    },
+    {
+      "key": "settings.developer.capture.status.peer",
+      "value": "एक सर्वर एडमिन के लिए आपका अवतार रिकॉर्ड हो रहा है।"
+    },
+    {
+      "key": "settings.developer.capture.status.exporting",
+      "value": "ज्यामिति और टेक्सचर सहेजे जा रहे हैं: {0}%"
+    },
+    {
+      "key": "settings.developer.capture.status.done",
+      "value": "पूरा हुआ। Blender में File > Import > Basis Capture से टेक इम्पोर्ट करें।"
+    },
+    {
+      "key": "settings.developer.capture.status.failed",
+      "value": "कैप्चर विफल रहा: {0}"
+    },
+    {
+      "key": "settings.developer.capture.status.stats",
+      "value": "{0}, {1} फ़्रेम, {2} एक्टर, {3} MB मोशन, {4} मेश, {5} टेक्सचर"
+    },
+    {
+      "key": "settings.developer.capture.start",
+      "value": "कैप्चर शुरू करें"
+    },
+    {
+      "key": "settings.developer.capture.start.tooltip",
+      "value": "Blender के लिए सीन की रिकॉर्डिंग शुरू करें या रोकें।"
+    },
+    {
+      "key": "settings.developer.capture.stop",
+      "value": "कैप्चर रोकें"
+    },
+    {
+      "key": "settings.developer.capture.openFolder",
+      "value": "कैप्चर फ़ोल्डर खोलें"
+    },
+    {
+      "key": "settings.developer.capture.rate",
+      "value": "कैप्चर दर"
+    },
+    {
+      "key": "settings.developer.capture.rate.tooltip",
+      "value": "प्रति सेकंड कितनी बार पोज़ रिकॉर्ड किए जाते हैं। ज़्यादा दर से Blender में स्लो मोशन ज़्यादा स्मूथ होता है और फ़ाइलें बड़ी बनती हैं। “हर फ़्रेम” आपकी फ़्रेम दर के हिसाब से चलता है।"
+    },
+    {
+      "key": "settings.developer.capture.rate.hz",
+      "value": "{0} Hz"
+    },
+    {
+      "key": "settings.developer.capture.rate.every",
+      "value": "हर फ़्रेम"
+    },
+    {
+      "key": "settings.developer.capture.lock",
+      "value": "इस सर्वर पर कैप्चर लॉक करें"
+    },
+    {
+      "key": "settings.developer.capture.unlock",
+      "value": "इस सर्वर पर कैप्चर अनलॉक करें"
+    },
+    {
+      "key": "settings.developer.capture.lock.tooltip",
+      "value": "केवल सर्वर एडमिन के लिए। लॉक रहने पर इस सर्वर पर कोई भी सीन या अवतार रिकॉर्ड नहीं कर सकता, सिवाय उन लोगों के जिन्हें basis.capture.record अनुमति दी गई है।"
+    },
+    {
+      "key": "settings.developer.capture.lock.locked",
+      "value": "इस सर्वर पर कैप्चर लॉक है। इसे अनलॉक करने के लिए किसी एडमिन से कहें।"
+    },
+    {
+      "key": "settings.developer.capture.lock.bypass",
+      "value": "इस सर्वर पर कैप्चर लॉक है, लेकिन आपकी अनुमतियाँ आपको रिकॉर्ड करने देती हैं।"
+    },
+    {
+      "key": "settings.developer.capture.lock.open",
+      "value": "यह सर्वर सीन कैप्चर की अनुमति देता है।"
+    },
+    {
+      "key": "settings.developer.capture.lock.unsupported",
+      "value": "यह सर्वर सीन कैप्चर का समर्थन नहीं करता, इसलिए रिकॉर्डिंग बंद है।"
+    },
+    {
+      "key": "settings.developer.capture.section.what",
+      "value": "क्या रिकॉर्ड करना है"
+    },
+    {
+      "key": "settings.developer.capture.section.quality",
+      "value": "गुणवत्ता"
+    },
+    {
+      "key": "settings.developer.capture.section.privacy",
+      "value": "जब कोई और रिकॉर्ड करे"
+    },
+    {
+      "key": "settings.developer.capture.consent.title",
+      "value": "सीन रिकॉर्डिंग का अनुरोध"
+    },
+    {
+      "key": "settings.developer.capture.consent.body",
+      "value": "{0} ने Blender में रेंडर करने के लिए इस सीन को रिकॉर्ड करने की अनुमति माँगी है। इसमें आप भी शामिल हैं: आपका अवतार, उसका मोशन, चेहरे और आँखों की हरकतें। अनुमति देने पर आपका अपना क्लाइंट भी आपके अवतार को पूरी गुणवत्ता में रिकॉर्ड करेगा और रिकॉर्डिंग रुकने पर उन्हें भेज देगा। अगर “मेरा माइक्रोफ़ोन भेजें” चालू है तो आपके माइक्रोफ़ोन की आवाज़ भी भेजी जाएगी। अस्वीकार करने पर आप उनकी रिकॉर्डिंग में शामिल नहीं होंगे।"
+    },
+    {
+      "key": "settings.developer.capture.consent.allow",
+      "value": "अनुमति दें"
+    },
+    {
+      "key": "settings.developer.capture.consent.decline",
+      "value": "अस्वीकार करें"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy",
+      "value": "रिकॉर्डिंग के अनुरोध"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.tooltip",
+      "value": "जब कोई सर्वर एडमिन आपको रिकॉर्ड करने की अनुमति माँगे तो क्या हो। अस्वीकार करने पर आप उनकी रिकॉर्डिंग में शामिल नहीं होंगे।"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.ask",
+      "value": "मुझसे पूछें"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.allow",
+      "value": "हमेशा अनुमति दें"
+    },
+    {
+      "key": "settings.developer.capture.consent.policy.decline",
+      "value": "हमेशा अस्वीकार करें"
+    },
+    {
+      "key": "settings.developer.capture.consent.recording",
+      "value": "आपने {0} को खुद को रिकॉर्ड करने की अनुमति दी है। आपका अवतार इसी डिवाइस पर रिकॉर्ड हो रहा है और रिकॉर्डिंग रुकने पर उन्हें भेज दिया जाएगा।"
+    },
+    {
+      "key": "settings.developer.capture.consent.autoDeclined",
+      "value": "{0} ने आपको रिकॉर्ड करने की अनुमति माँगी और अनुरोध अपने आप अस्वीकार कर दिया गया।"
+    },
+    {
+      "key": "settings.developer.capture.consent.summary",
+      "value": "खिलाड़ी: {0} ने अनुमति दी, {1} ने अस्वीकार किया, {2} का जवाब बाकी है। केवल अनुमति देने वाले खिलाड़ी रिकॉर्ड किए जाते हैं।"
+    },
+    {
+      "key": "settings.developer.capture.consent.unavailable",
+      "value": "दूसरे खिलाड़ियों से पूछा नहीं जा सका, इसलिए केवल आप और वर्ल्ड रिकॉर्ड हो रहे हैं।"
+    },
+    {
+      "key": "settings.developer.capture.lock.adminsOnly",
+      "value": "इस सर्वर पर केवल सर्वर एडमिन रिकॉर्ड कर सकते हैं। अगर कोई एडमिन रिकॉर्ड करेगा, तो पहले आपसे पूछा जाएगा।"
+    }
+  ]
+}
