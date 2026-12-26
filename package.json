@@ -1,6 +1,6 @@
 {
   "name": "com.basis.capture",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "displayName": "Basis Scene Capture",
   "description": "Records everything needed to rebuild a Basis scene in Blender: every avatar's bones, blend shapes, eyes and jiggle each frame, the world and props with geometry, materials and textures, lights, cameras and microphone audio. Server admins can collect each player's own full-fidelity local capture of the same take and splice it in. Includes a Blender 4.2+ importer in Blender~/basis_capture.",
   "author": {
