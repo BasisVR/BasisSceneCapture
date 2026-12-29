@@ -1,0 +1,29 @@
+{
+    "name": "Basis.Capture.Camera",
+    "rootNamespace": "Basis.Capture",
+    "references": [
+        "Basis.Capture",
+        "BasisCamera",
+        "Basis Framework",
+        "BasisSDK",
+        "BasisCommon",
+        "BasisNetworkCore"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "BASIS_HAS_CAMERA"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.basis.camera",
+            "expression": "",
+            "define": "BASIS_HAS_CAMERA"
+        }
+    ],
+    "noEngineReferences": false
+}

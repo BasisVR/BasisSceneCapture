@@ -25,6 +25,7 @@ namespace Basis.Capture
             BasisMenuPanel.PanelData data = new BasisMenuPanel.PanelData { Title = title, PanelSize = new Vector2(950, 640), PanelPosition = new Vector3(0, -40, -5) };
             BasisMenuPanel panel = BasisMenuPanel.CreateNew(data, BasisMainMenu.Instance.MenuObjectInstance.PanelRoot, BasisMenuPanel.PanelStyles.Page);
             panel.SetLayer(BasisMenuPanel.PanelLayer.Overlay);
+            Basis.Scripts.UI.BasisExactClick.Mark(panel);
             BasisPanelMoveHandle.Attach(panel, nameof(BasisCaptureConsentPrompt));
             PanelTabPage tab = PanelTabPage.CreateVertical(panel.Descriptor.ContentParent);
             RectTransform root = tab.Descriptor.ContentParent;
