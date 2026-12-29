@@ -23,6 +23,7 @@ namespace Basis.Capture
             group.SetBackgroundVisible(false);
             if (group.Header != null) group.Header.gameObject.SetActive(false);
             PanelButton record = PanelButton.CreateNew(group.ContentParent);
+            Basis.Scripts.UI.BasisExactClick.Mark(record);
             record.Descriptor.SetTitle(BasisLocalization.Get("settings.developer.capture.start"));
             record.Descriptor.SetTooltip(BasisLocalization.Get("settings.developer.capture.start.tooltip"));
             record.OnClicked += BasisCapture.Toggle;
@@ -39,6 +40,7 @@ namespace Basis.Capture
                 BasisFileBrowserUtility.Reveal(folder);
             };
             PanelButton lockButton = PanelButton.CreateNew(group.ContentParent);
+            Basis.Scripts.UI.BasisExactClick.Mark(lockButton);
             lockButton.Descriptor.SetTitle(BasisLocalization.Get("settings.developer.capture.unlock"));
             lockButton.Descriptor.SetTooltip(BasisLocalization.Get("settings.developer.capture.lock.tooltip"));
             lockButton.OnClicked += () => BasisCaptureNetwork.SetServerLock(!BasisCaptureNetwork.ServerLocked);

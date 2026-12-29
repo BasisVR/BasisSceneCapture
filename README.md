@@ -58,7 +58,9 @@ the Basis Package Manager (`basispm server-install`).
 2. **Stop Capture**. Geometry and textures finish saving in the background. The status line shows
    progress, who allowed the recording, and the folder, which you can open with **Open Capture
    Folder**.
-3. Takes are saved in `<persistentDataPath>/Captures/<date>_<time>/`.
+3. The handheld camera has the same start and stop as a fourth mode beside Photo, Video and GIF, while
+   you can record. It uses the settings chosen above.
+4. Takes are saved in `<persistentDataPath>/Captures/<date>_<time>/`.
 
 ## Blender add-on
 

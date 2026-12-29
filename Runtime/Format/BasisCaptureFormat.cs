@@ -14,7 +14,9 @@ namespace Basis.Capture
             if (string.IsNullOrEmpty(s)) return "unknown";
             System.Text.StringBuilder sb = new System.Text.StringBuilder(s.Length);
             foreach (char c in s) sb.Append(char.IsLetterOrDigit(c) || c == '-' || c == '_' || c == '.' ? c : '_');
-            return sb.ToString();
+            string name = sb.ToString().TrimEnd('.');
+            if (name.Length == 0) return "unknown";
+            return System.Text.RegularExpressions.Regex.IsMatch(name, @"^(CON|PRN|AUX|NUL|COM[0-9\u00B9\u00B2\u00B3]|LPT[0-9\u00B9\u00B2\u00B3])(\.|$)", System.Text.RegularExpressions.RegexOptions.IgnoreCase | System.Text.RegularExpressions.RegexOptions.CultureInvariant) ? "_" + name : name;
         }
     }
 }

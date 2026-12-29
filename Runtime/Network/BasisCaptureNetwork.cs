@@ -67,13 +67,15 @@ namespace Basis.Capture
         }
         private static readonly Dictionary<string, float> declinedAt = new Dictionary<string, float>();
         public static bool MayRecord => !BasisNetworkConnection.LocalPlayerIsConnected || (HaveLockState && LocalMayCollect && (!ServerLocked || MayBypassLock));
+        /// <summary><see cref="MayRecord"/> between the join and leave events. The connection itself is still up when leaving is announced.</summary>
+        public static bool RecordingOffered => !joined || MayRecord;
         public static void SetServerLock(bool locked)
         {
             if (CanToggleLock) SendControl(BasisCaptureProtocol.OpSetLock, locked ? 1u : 0u, 0);
         }
         public static BasisCaptureSession PeerSession { get; private set; }
         private static ushort dataId, peerRequester;
-        private static bool hasDataId, initialized;
+        private static bool hasDataId, initialized, joined, queryPending, queryAgain;
         private static uint peerSessionId;
         private static Outgoing outgoing;
         private static readonly Dictionary<ushort, Incoming> incoming = new Dictionary<ushort, Incoming>();
@@ -91,8 +93,12 @@ namespace Basis.Capture
             BasisNetworkPlayer.OnRemotePlayerJoined += OnRemoteJoined;
             BasisNetworkPlayer.OnRemotePlayerLeft -= OnRemoteLeft;
             BasisNetworkPlayer.OnRemotePlayerLeft += OnRemoteLeft;
+            BasisNetworkManagement.OnlocalPermissionsChanged -= OnPermissionsChanged;
+            BasisNetworkManagement.OnlocalPermissionsChanged += OnPermissionsChanged;
             Application.quitting -= OnQuit;
             Application.quitting += OnQuit;
+            joined = BasisNetworkPlayer.LocalPlayer != null;
+            queryPending = queryAgain = false;
             if (BasisNetworkPlayer.LocalPlayer != null) _ = ResolveDataId();
         }
         private static void OnQuit()
@@ -103,7 +109,30 @@ namespace Basis.Capture
         }
         public static bool ServerSupportsCollection => BasisClientMessageRegistry.IsPluginSupplied(BasisCaptureProtocol.MessageName);
         public static bool LocalMayCollect => IsCaptureAdmin || BasisNetworkModeration.LocalPlayerHasNode(BasisCaptureProtocol.PermissionNode);
-        private static void OnLocalJoined(BasisNetworkPlayer player, BasisLocalPlayer local) => _ = ResolveDataId();
+        private static void OnLocalJoined(BasisNetworkPlayer player, BasisLocalPlayer local)
+        {
+            joined = true;
+            _ = ResolveDataId();
+            Changed?.Invoke();
+        }
+        /// <summary>
+        /// The server sends its answer on joining and when its lock changes, not when this player's permissions do, so it
+        /// is asked again. One question is out at a time: a server that never answers is asked once.
+        /// </summary>
+        private static void OnPermissionsChanged()
+        {
+            AskLockState();
+            Changed?.Invoke();
+        }
+        private static void AskLockState()
+        {
+            if (queryPending)
+            {
+                queryAgain = true;
+                return;
+            }
+            queryPending = SendControl(BasisCaptureProtocol.OpQueryLock, 0, 0);
+        }
         private static async Task ResolveDataId()
         {
             BasisIdResolutionResult result = await BasisNetworkIdResolver.ResolveAsync(BasisCaptureProtocol.DataMessageId);
@@ -116,6 +145,8 @@ namespace Basis.Capture
         }
         private static void OnLocalLeft(BasisNetworkPlayer player, BasisLocalPlayer local)
         {
+            joined = false;
+            queryPending = queryAgain = false;
             hasDataId = false;
             HaveLockState = false;
             ServerLocked = true;
@@ -197,6 +228,12 @@ namespace Basis.Capture
                     CanToggleLock = (ticks & 2) != 0;
                     IsCaptureAdmin = (ticks & 4) != 0;
                     HaveLockState = true;
+                    queryPending = false;
+                    if (queryAgain)
+                    {
+                        queryAgain = false;
+                        AskLockState();
+                    }
                     if (!MayRecord && BasisCapture.Recording)
                     {
                         BasisCapture.Stop();
